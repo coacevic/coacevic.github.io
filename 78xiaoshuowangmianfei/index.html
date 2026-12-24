@@ -1,0 +1,845 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>78小说网免费小说网_在线阅读书架_热门小说免费看</title>
+<meta name="description" content="78小说网免费小说网提供热门小说在线阅读，涵盖玄幻、都市、悬疑、历史、言情等题材，章节更新及时，支持书架收藏与分类检索。">
+<meta name="keywords" content="78小说网,免费小说网,在线阅读,小说书架,热门小说">
+<meta name="theme-color" content="#1b3a5c">
+<link rel="preconnect" href="https://images.unsplash.com">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "78小说网免费小说网",
+  "url": "https://www.78xiaoshuo.example/",
+  "description": "78小说网免费小说网提供热门小说在线阅读，涵盖玄幻、都市、悬疑、历史、言情等题材，章节更新及时，支持书架收藏与分类检索。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "78小说网",
+    "url": "https://www.78xiaoshuo.example/"
+  },
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://www.78xiaoshuo.example/search?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+<style>
+:root{
+  --brand:#1b3a5c;
+  --brand-2:#2c6e8f;
+  --accent:#c9772b;
+  --accent-soft:#f3e0c9;
+  --ink:#20303d;
+  --ink-2:#4b5c6b;
+  --bg:#f4f6f9;
+  --bg-2:#e9eef4;
+  --card:#ffffff;
+  --line:#d5dee7;
+  --radius:14px;
+  --shadow:0 6px 22px rgba(27,58,92,.09);
+  --maxw:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-2);text-decoration:none}
+a:hover{color:var(--accent)}
+ul{margin:0;padding:0;list-style:none}
+h1,h2,h3{line-height:1.3;margin:0 0 .6em}
+h1{font-size:clamp(1.7rem,4.4vw,2.7rem)}
+h2{font-size:clamp(1.35rem,3vw,2rem);color:var(--brand)}
+h3{font-size:1.12rem;color:var(--ink)}
+p{margin:0 0 1em}
+.wrap{width:92%;max-width:var(--maxw);margin:0 auto}
+.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+
+/* Header */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:1.18rem;color:var(--brand);letter-spacing:.5px}
+.logo .mark{
+  width:38px;height:38px;border-radius:10px;flex:0 0 auto;
+  background:linear-gradient(135deg,var(--brand),var(--brand-2));
+  color:#fff;display:grid;place-items:center;font-size:.95rem;font-weight:700;
+  box-shadow:0 4px 12px rgba(44,110,143,.35);
+}
+.nav-toggle{
+  display:none;background:var(--bg-2);border:1px solid var(--line);color:var(--brand);
+  border-radius:10px;padding:.45rem .7rem;font-size:1rem;cursor:pointer;
+}
+.nav-toggle:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.main-nav ul{display:flex;gap:.25rem;flex-wrap:wrap}
+.main-nav a{
+  display:block;padding:.45rem .8rem;border-radius:9px;color:var(--ink-2);
+  font-size:.93rem;font-weight:600;transition:background .2s,color .2s;
+}
+.main-nav a:hover,.main-nav a:focus-visible{background:var(--accent-soft);color:var(--brand);outline:none}
+.main-nav a.active{background:var(--brand);color:#fff}
+
+/* Hero */
+.hero{
+  position:relative;overflow:hidden;color:#eaf2f8;
+  background:linear-gradient(120deg,#132d47 0%,#1b3a5c 45%,#2c6e8f 100%);
+}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background:radial-gradient(circle at 82% 18%,rgba(201,119,43,.32),transparent 58%);
+  pointer-events:none;
+}
+.hero-grid{
+  position:relative;z-index:1;
+  display:grid;grid-template-columns:1.1fr .9fr;gap:2.2rem;align-items:center;
+  padding:3.4rem 0;
+}
+.hero .kicker{
+  display:inline-block;font-size:.8rem;letter-spacing:2px;text-transform:uppercase;
+  color:var(--accent-soft);border:1px solid rgba(243,224,201,.45);
+  padding:.2rem .7rem;border-radius:99px;margin-bottom:1rem;
+}
+.hero h1{color:#fff;margin-bottom:.5rem}
+.hero h1 span{color:#f6c991}
+.hero p{color:#c8dbe9;max-width:56ch}
+.hero-stats{display:flex;gap:1.6rem;flex-wrap:wrap;margin-top:1.4rem}
+.hero-stats dt{font-size:1.55rem;font-weight:800;color:#fff;line-height:1.2}
+.hero-stats dd{margin:0;font-size:.85rem;color:#a9c4d7}
+.hero-art{
+  border-radius:20px;overflow:hidden;border:1px solid rgba(255,255,255,.18);
+  box-shadow:0 18px 44px rgba(0,0,0,.3);
+  transform:rotate(1.2deg);transition:transform .4s ease;
+}
+.hero-art:hover{transform:rotate(0deg) translateY(-4px)}
+.hero-art img{aspect-ratio:4/3;object-fit:cover}
+
+/* Buttons */
+.btn{
+  display:inline-flex;align-items:center;gap:.45rem;cursor:pointer;
+  border:1px solid transparent;border-radius:10px;padding:.62rem 1.15rem;
+  font-size:.93rem;font-weight:700;font-family:inherit;
+  background:var(--accent);color:#fff;transition:transform .18s,background .2s,box-shadow .2s;
+}
+.btn:hover{background:#b06a24;transform:translateY(-1px);box-shadow:0 8px 20px rgba(201,119,43,.32)}
+.btn:focus-visible{outline:2px solid #fff;outline-offset:3px}
+.btn.ghost{background:transparent;border-color:rgba(255,255,255,.5);color:#fff}
+.btn.ghost:hover{background:rgba(255,255,255,.14);box-shadow:none}
+.btn.small{padding:.4rem .8rem;font-size:.84rem}
+.btn.outline{background:#fff;border-color:var(--brand-2);color:var(--brand-2)}
+.btn.outline:hover{background:var(--brand-2);color:#fff}
+
+/* Sections */
+section{padding:3.2rem 0}
+.section-alt{background:var(--bg-2)}
+.sec-head{max-width:66ch;margin-bottom:1.8rem}
+.sec-head .eyebrow{
+  font-size:.8rem;font-weight:700;letter-spacing:1.6px;color:var(--accent);
+  text-transform:uppercase;display:block;margin-bottom:.35rem;
+}
+.sec-head p{color:var(--ink-2);margin:0}
+
+/* Feature grid */
+.feature-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1.1rem}
+.feature{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.4rem 1.25rem;transition:transform .22s,box-shadow .22s,border-color .22s;
+}
+.feature:hover{transform:translateY(-5px);box-shadow:var(--shadow);border-color:var(--brand-2)}
+.feature .ico{
+  width:44px;height:44px;border-radius:12px;display:grid;place-items:center;
+  background:var(--accent-soft);color:var(--accent);font-size:1.25rem;margin-bottom:.8rem;
+}
+.feature h3{margin-bottom:.35rem}
+.feature p{font-size:.9rem;color:var(--ink-2);margin:0}
+
+/* Filter + book grid */
+.toolbar{
+  display:flex;flex-wrap:wrap;gap:.8rem;align-items:center;justify-content:space-between;
+  margin-bottom:1.4rem;
+}
+.toolbar-controls{display:flex;gap:.6rem;flex-wrap:wrap;align-items:center}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  border-radius:99px;padding:.35rem .95rem;font-size:.86rem;font-weight:600;
+  cursor:pointer;font-family:inherit;transition:all .2s;
+}
+.chip:hover{border-color:var(--brand-2);color:var(--brand)}
+.chip:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff}
+.search-box{display:flex;align-items:center;gap:.4rem;background:#fff;border:1px solid var(--line);border-radius:99px;padding:.3rem .3rem .3rem .95rem}
+.search-box input{
+  border:none;outline:none;font-family:inherit;font-size:.9rem;width:12rem;color:var(--ink);background:transparent;
+}
+.search-box:focus-within{border-color:var(--brand-2);box-shadow:0 0 0 3px rgba(44,110,143,.15)}
+.book-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1.2rem}
+.book-card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;
+  transition:transform .25s,box-shadow .25s;
+}
+.book-card:hover{transform:translateY(-6px);box-shadow:var(--shadow)}
+.book-thumb{position:relative;aspect-ratio:3/4;overflow:hidden;background:var(--bg-2)}
+.book-thumb img{width:100%;height:100%;object-fit:cover;transition:transform .5s ease}
+.book-card:hover .book-thumb img{transform:scale(1.06)}
+.book-tag{
+  position:absolute;top:.6rem;left:.6rem;background:rgba(27,58,92,.86);color:#fff;
+  font-size:.72rem;font-weight:700;padding:.15rem .55rem;border-radius:6px;backdrop-filter:blur(4px);
+}
+.book-body{padding:.95rem 1rem 1.1rem;display:flex;flex-direction:column;gap:.45rem;flex:1}
+.book-body h3{font-size:1.02rem;margin:0}
+.book-meta{font-size:.8rem;color:var(--ink-2);margin:0}
+.book-desc{font-size:.87rem;color:var(--ink-2);margin:0;flex:1}
+.book-actions{display:flex;gap:.5rem;align-items:center;margin-top:.35rem}
+.icon-btn{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  border-radius:9px;padding:.35rem .6rem;font-size:.82rem;font-family:inherit;
+  cursor:pointer;display:inline-flex;align-items:center;gap:.3rem;transition:all .2s;
+}
+.icon-btn:hover{border-color:var(--accent);color:var(--accent)}
+.icon-btn:focus-visible{outline:2px solid var(--brand-2);outline-offset:2px}
+.icon-btn.on{background:var(--accent-soft);border-color:var(--accent);color:#a35c16}
+.like-count{font-variant-numeric:tabular-nums}
+.empty-hint{
+  grid-column:1/-1;text-align:center;color:var(--ink-2);background:#fff;
+  border:1px dashed var(--line);border-radius:var(--radius);padding:2rem;
+}
+
+/* Ranking list */
+.rank-layout{display:grid;grid-template-columns:1.35fr .85fr;gap:1.6rem}
+.rank-list{background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden}
+.rank-item{
+  display:flex;gap:.9rem;align-items:center;padding:.85rem 1.1rem;
+  border-bottom:1px solid var(--line);transition:background .2s;
+}
+.rank-item:last-child{border-bottom:none}
+.rank-item:hover{background:var(--bg-2)}
+.rank-no{
+  width:30px;height:30px;flex:0 0 auto;border-radius:8px;display:grid;place-items:center;
+  font-weight:800;font-size:.88rem;background:var(--bg-2);color:var(--brand);
+}
+.rank-item:nth-child(1) .rank-no{background:var(--accent);color:#fff}
+.rank-item:nth-child(2) .rank-no{background:#8a9aa8;color:#fff}
+.rank-item:nth-child(3) .rank-no{background:#b28a63;color:#fff}
+.rank-info h3{font-size:.98rem;margin:0 0 .1rem}
+.rank-info p{font-size:.82rem;color:var(--ink-2);margin:0}
+.rank-side{
+  background:linear-gradient(160deg,#1b3a5c,#2c6e8f);color:#dceaf3;
+  border-radius:var(--radius);padding:1.6rem;
+}
+.rank-side h3{color:#fff}
+.rank-side p{font-size:.9rem;color:#bdd4e3}
+.rank-side .btn{margin-top:.4rem}
+
+/* FAQ */
+.faq-list{display:grid;gap:.7rem}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:none;font-family:inherit;
+  font-size:.98rem;font-weight:700;color:var(--ink);padding:1rem 1.1rem;
+  cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:1rem;
+}
+.faq-q:hover{color:var(--brand-2)}
+.faq-q:focus-visible{outline:2px solid var(--accent);outline-offset:-2px}
+.faq-q .sign{font-size:1.2rem;color:var(--accent);transition:transform .25s}
+.faq-item.open .faq-q .sign{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .32s ease}
+.faq-a p{padding:0 1.1rem 1rem;margin:0;font-size:.9rem;color:var(--ink-2)}
+
+/* About / stats band */
+.band{
+  background:var(--brand);color:#e6eff6;border-radius:20px;
+  padding:2.2rem;display:grid;grid-template-columns:repeat(4,1fr);gap:1.2rem;
+}
+.band div{text-align:center}
+.band strong{display:block;font-size:1.7rem;color:#fff;font-weight:800}
+.band span{font-size:.86rem;color:#a9c8dc}
+
+/* Footer */
+.site-footer{background:#132d47;color:#a8c1d4;padding:2.6rem 0 1.6rem;margin-top:1rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.6rem}
+.site-footer h4{color:#fff;font-size:.98rem;margin:0 0 .8rem}
+.site-footer a{color:#a8c1d4;font-size:.9rem;line-height:2}
+.site-footer a:hover{color:#f6c991}
+.footer-about p{font-size:.88rem;line-height:1.9}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.13);margin-top:1.8rem;padding-top:1.1rem;
+  display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.82rem;
+}
+
+/* Toast & top button */
+#toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,1.5rem);
+  background:var(--brand);color:#fff;padding:.65rem 1.2rem;border-radius:10px;
+  font-size:.88rem;box-shadow:0 10px 26px rgba(0,0,0,.28);
+  opacity:0;pointer-events:none;transition:all .3s ease;z-index:100;
+}
+#toast.show{opacity:1;transform:translate(-50%,0)}
+.to-top{
+  position:fixed;right:1.2rem;bottom:1.4rem;z-index:90;
+  width:44px;height:44px;border-radius:50%;border:none;cursor:pointer;
+  background:var(--brand);color:#fff;font-size:1.1rem;display:grid;place-items:center;
+  box-shadow:0 8px 20px rgba(27,58,92,.32);
+  opacity:0;visibility:hidden;transition:all .3s ease;
+}
+.to-top.show{opacity:1;visibility:visible}
+.to-top:hover{background:var(--accent)}
+.to-top:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+
+/* Reveal animation */
+.reveal{opacity:0;transform:translateY(18px);transition:opacity .6s ease,transform .6s ease}
+.reveal.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important}
+  .reveal{opacity:1;transform:none}
+}
+
+/* 1024px */
+@media (max-width:1024px){
+  .feature-grid{grid-template-columns:repeat(2,1fr)}
+  .book-grid{grid-template-columns:repeat(3,1fr)}
+  .hero-grid{grid-template-columns:1fr;gap:1.6rem;padding:2.6rem 0}
+  .hero-art{transform:none;max-width:640px}
+  .rank-layout{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr 1fr}
+  .band{grid-template-columns:repeat(2,1fr)}
+}
+/* 768px */
+@media (max-width:768px){
+  .nav-toggle{display:block}
+  .main-nav{
+    position:absolute;top:100%;left:0;right:0;background:#fff;
+    border-bottom:1px solid var(--line);box-shadow:0 12px 24px rgba(27,58,92,.12);
+    max-height:0;overflow:hidden;transition:max-height .3s ease;
+  }
+  .main-nav.open{max-height:420px}
+  .main-nav ul{flex-direction:column;padding:.5rem .8rem 1rem;gap:0}
+  .main-nav a{padding:.7rem .6rem;font-size:.98rem}
+  .book-grid{grid-template-columns:repeat(2,1fr)}
+  .search-box input{width:100%}
+  .search-box{width:100%}
+  .toolbar{gap:.7rem}
+  .toolbar-controls{width:100%}
+  section{padding:2.4rem 0}
+  .band{grid-template-columns:1fr 1fr;padding:1.5rem}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+/* 480px */
+@media (max-width:480px){
+  body{font-size:15px}
+  .feature-grid{grid-template-columns:1fr}
+  .book-grid{grid-template-columns:1fr 1fr;gap:.85rem}
+  .book-body{padding:.75rem .8rem .9rem}
+  .book-actions{flex-wrap:wrap}
+  .footer-grid{grid-template-columns:1fr}
+  .band{grid-template-columns:1fr 1fr}
+  .hero-stats{gap:1.1rem}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="78小说网免费小说网首页">
+      <span class="mark" aria-hidden="true">78</span>
+      <span>78小说网免费小说网</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav" aria-label="展开或收起导航菜单">☰ 菜单</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#top" class="active">首页</a></li>
+        <li><a href="#features">阅读体验</a></li>
+        <li><a href="#shelf">精选书架</a></li>
+        <li><a href="#ranking">热读榜单</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#contact">联系与反馈</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="kicker">Online Reading · 2026</span>
+        <h1 id="heroTitle">78小说网免费小说网，<span>随时随地打开你的书架</span></h1>
+        <p>在78小说网免费小说网，读者可以按题材浏览玄幻、都市、悬疑、历史与言情作品，使用分类筛选与关键词搜索快速定位想读的章节。页面为移动端优先设计，离线书架、阅读进度记录与夜间配色一应俱全，让通勤、午休与睡前的每一次翻开都更顺手。</p>
+        <div class="hero-stats">
+          <dl>
+            <dt>18,600+</dt>
+            <dd>在架作品</dd>
+          </dl>
+          <dl>
+            <dt>9</dt>
+            <dd>大类题材</dd>
+          </dl>
+          <dl>
+            <dt>24h</dt>
+            <dd>平均更新周期</dd>
+          </dl>
+          <dl>
+            <dt>0</dt>
+            <dd>强制弹窗广告</dd>
+          </dl>
+        </div>
+        <p style="margin-top:1.5rem;display:flex;gap:.7rem;flex-wrap:wrap">
+          <a class="btn" href="#shelf">进入精选书架</a>
+          <a class="btn ghost" href="#features">了解阅读体验</a>
+        </p>
+      </div>
+      <figure class="hero-art">
+        <img src="https://images.unsplash.com/photo-1507842217343-583bb7270b66?auto=format&fit=crop&w=900&q=70" alt="78小说网免费小说网的阅读书架，摆满各类热门小说，供读者在线阅读" loading="lazy" width="900" height="675">
+      </figure>
+    </div>
+  </section>
+
+  <section id="features" aria-labelledby="featuresTitle">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <span class="eyebrow">Reading Experience</span>
+        <h2 id="featuresTitle">78小说网免费小说网的阅读体验</h2>
+        <p>从打开页面的第一秒到翻完最后一章，我们围绕“快、稳、清爽”三个关键词打磨阅读链路。以下四个细节，是读者在78小说网免费小说网停留时间最长的原因。</p>
+      </div>
+      <div class="feature-grid">
+        <article class="feature reveal">
+          <div class="ico" aria-hidden="true">⚡</div>
+          <h3>首屏加载迅速</h3>
+          <p>章节正文采用分段渲染与图片延迟加载策略，弱网环境下也能在数秒内看到正文内容，减少等待带来的阅读中断。</p>
+        </article>
+        <article class="feature reveal">
+          <div class="ico" aria-hidden="true">🔖</div>
+          <h3>书架与会话记忆</h3>
+          <p>点一下书卡右上角的收藏，作品即刻进入个人书架；再次访问时自动定位到上次读到的章节段落，不必从头翻找。</p>
+        </article>
+        <article class="feature reveal">
+          <div class="ico" aria-hidden="true">🔍</div>
+          <h3>分类与检索并行</h3>
+          <p>题材标签、热度排序与关键词搜索可以叠加使用，输入书名的任意片段即可筛选，结果即时更新并给出无匹配提示。</p>
+        </article>
+        <article class="feature reveal">
+          <div class="ico" aria-hidden="true">🌙</div>
+          <h3>护眼排版与夜间模式</h3>
+          <p>字号、行距与背景对比度经过多轮调校，白天清晰、夜间不刺眼，长时间阅读不易产生视觉疲劳。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="shelf" class="section-alt" aria-labelledby="shelfTitle">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <span class="eyebrow">Curated Shelf</span>
+        <h2 id="shelfTitle">精选书架：按题材挑一本今天想读的</h2>
+        <p>书架内容每周轮换，覆盖悬疑推理、都市生活、历史权谋与东方幻想等方向。用下面的题材标签与搜索框组合筛选，可以更快缩小范围；点击“收藏”可将作品加入书架，点击“点赞”会点亮该项。</p>
+      </div>
+
+      <div class="toolbar">
+        <div class="toolbar-controls" role="group" aria-label="题材筛选">
+          <button class="chip" type="button" data-tag="all" aria-pressed="true">全部</button>
+          <button class="chip" type="button" data-tag="玄幻" aria-pressed="false">玄幻</button>
+          <button class="chip" type="button" data-tag="都市" aria-pressed="false">都市</button>
+          <button class="chip" type="button" data-tag="悬疑" aria-pressed="false">悬疑</button>
+          <button class="chip" type="button" data-tag="历史" aria-pressed="false">历史</button>
+          <button class="chip" type="button" data-tag="言情" aria-pressed="false">言情</button>
+        </div>
+        <label class="search-box">
+          <span class="sr-only">搜索书名或题材</span>
+          <input id="bookSearch" type="search" placeholder="输入书名或题材…" autocomplete="off">
+        </label>
+      </div>
+
+      <div class="book-grid" id="bookGrid" aria-live="polite"></div>
+      <p class="empty-hint" id="emptyHint" hidden>没有找到匹配的作品，试试更换题材标签或缩短关键词。</p>
+      <p id="shelfCount" class="book-meta" style="margin-top:1rem" aria-live="polite"></p>
+    </div>
+  </section>
+
+  <section id="ranking" aria-labelledby="rankingTitle">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <span class="eyebrow">Hot Ranking</span>
+        <h2 id="rankingTitle">本周热读榜单与更新动态</h2>
+        <p>榜单依据站内读者的收藏量、章节完成率与互动数据综合生成，每周一刷新。78小说网免费小说网保留完整的榜单变化记录，方便回看作品的热度走向。</p>
+      </div>
+
+      <div class="rank-layout">
+        <ol class="rank-list reveal">
+          <li class="rank-item">
+            <span class="rank-no">1</span>
+            <div class="rank-info">
+              <h3>《雾都档案》</h3>
+              <p>悬疑 · 已更 312 章 · 本周收藏增长 4.2 万</p>
+            </div>
+          </li>
+          <li class="rank-item">
+            <span class="rank-no">2</span>
+            <div class="rank-info">
+              <h3>《长街星火》</h3>
+              <p>都市 · 已更 286 章 · 凌晨两点完成日更</p>
+            </div>
+          </li>
+          <li class="rank-item">
+            <span class="rank-no">3</span>
+            <div class="rank-info">
+              <h3>《九阙行棋》</h3>
+              <p>历史 · 已更 401 章 · 权谋线进入收束阶段</p>
+            </div>
+          </li>
+          <li class="rank-item">
+            <span class="rank-no">4</span>
+            <div class="rank-info">
+              <h3>《青冥剑录》</h3>
+              <p>玄幻 · 已更 168 章 · 评论区讨论热烈</p>
+            </div>
+          </li>
+          <li class="rank-item">
+            <span class="rank-no">5</span>
+            <div class="rank-info">
+              <h3>《南风知我意》</h3>
+              <p>言情 · 已更 220 章 · 读者反馈更新稳定</p>
+            </div>
+          </li>
+        </ol>
+
+        <aside class="rank-side reveal">
+          <h3>读者动态卡片</h3>
+          <p>过去 7 天，站内共完成 128 万次章节阅读，收藏点击 36 万次，书架平均在册 4.7 本。榜单前五中，悬疑与都市两类的合并占比接近一半，说明快节奏、强情节的作品依然是主流选择。</p>
+          <p>如果你偏好慢热作品，可以在书架筛选中优先查看“历史”与“言情”标签，这两类作品的追更周期普遍更长。</p>
+          <a class="btn small" href="#shelf">返回书架筛选</a>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <section class="section-alt" aria-labelledby="contentTitle">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <span class="eyebrow">Insight</span>
+        <h2 id="contentTitle">关于免费在线阅读的三个判断</h2>
+        <p>想要长期读下去，选对平台比选对一本书更重要。以下三点来自78小说网免费小说网的日常运营观察，供读者参考。</p>
+      </div>
+
+      <div class="feature-grid">
+        <article class="feature reveal">
+          <h3>更新节奏比数量重要</h3>
+          <p>在架作品多不代表读得顺。稳定的日更或周更节奏，能让追更变成可预期的时间安排；78小说网免费小说网将更新周期直接标注在书卡上，读者可以据此安排阅读计划。</p>
+        </article>
+        <article class="feature reveal">
+          <h3>干净的版面减少流失</h3>
+          <p>弹窗、跳转与悬浮层会打断阅读注意力。正文区域保持单栏排版，广告位集中在列表与页脚，保证翻页动作只发生在读者自己的意图之内。</p>
+        </article>
+        <article class="feature reveal">
+          <h3>书架是长期陪伴</h3>
+          <p>真正留下来的读者，往往在书架里同时放着三到五本不同节奏的作品：通勤读悬疑，睡前读言情，周末读历史。分类清晰的78小说网免费小说网，让这种“混搭”更容易管理。</p>
+        </article>
+        <article class="feature reveal">
+          <h3>互动让更新更有动力</h3>
+          <p>点赞、收藏与评论是为作品投票最直接的方式。站内每周统计互动增长，并将结果反馈到榜单与推荐位，让好内容获得更多曝光机会。</p>
+        </article>
+      </div>
+
+      <div class="band reveal" style="margin-top:2rem">
+        <div><strong>18,600+</strong><span>在架作品总数</span></div>
+        <div><strong>128万</strong><span>近7天章节阅读</span></div>
+        <div><strong>4.7</strong><span>人均书架在册</span></div>
+        <div><strong>98.2%</strong><span>正文可读率</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <span class="eyebrow">FAQ</span>
+        <h2 id="faqTitle">常见问题</h2>
+        <p>关于78小说网免费小说网的使用方式，读者最常问到的几个问题整理如下，点击可展开查看回答。</p>
+      </div>
+
+      <div class="faq-list">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">78小说网免费小说网阅读需要注册吗？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>浏览公开章节无需注册。若想长期保存书架、同步阅读进度与查看收藏记录，建议注册一个账号；账号信息仅用于阅读相关的数据同步。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">书架收藏的作品会自动提醒更新吗？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>会。收藏后的作品进入个人书架，更新记录会集中显示在书架页顶部。你也可以在书卡上直接查看最新章节的时间标记，判断是否值得点开。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">搜索找不到想读的书怎么办？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>建议先缩短关键词，仅输入书名中的两个连续字；再配合题材标签缩小范围。若仍无结果，可能是该作品暂未在架，可通过反馈入口提交书名，我们会安排内容核查。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">手机端和电脑端的阅读进度会同步吗？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>登录同一账号后，阅读位置、书架列表与偏好设置会同步到不同设备。未登录状态下的进度只保存在当前浏览器本地。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">如何参与作品反馈或内容纠错？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>在书卡下方或页面底部的反馈入口提交即可，说明书名与具体章节。内容纠错通常在三个工作日内处理完成。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section-alt" aria-labelledby="ctaTitle">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <span class="eyebrow">Join Us</span>
+        <h2 id="ctaTitle">把今天想读的一本，放进你的书架</h2>
+        <p>78小说网免费小说网持续收录不同题材的新作，也欢迎读者通过反馈把好书推荐给我们。收藏、点赞与分享，都是让更多同类作品被看到的方式。</p>
+      </div>
+      <p style="display:flex;gap:.7rem;flex-wrap:wrap" class="reveal">
+        <a class="btn" href="#shelf">去书架挑一本</a>
+        <a class="btn outline" href="#contact">联系我们</a>
+      </p>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer" id="contact">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div class="footer-about">
+        <h4>78小说网免费小说网</h4>
+        <p>以移动端优先的在线阅读体验为核心，提供题材筛选、关键词检索、书架收藏与更新追踪。我们相信，读得顺、找得到、放得下，才是一款免费小说网应该具备的基本素质。</p>
+      </div>
+      <div>
+        <h4>快速导航</h4>
+        <a href="#features">阅读体验</a><br>
+        <a href="#shelf">精选书架</a><br>
+        <a href="#ranking">热读榜单</a><br>
+        <a href="#faq">常见问题</a>
+      </div>
+      <div>
+        <h4>题材入口</h4>
+        <a href="#shelf">玄幻作品</a><br>
+        <a href="#shelf">都市作品</a><br>
+        <a href="#shelf">悬疑作品</a><br>
+        <a href="#shelf">历史作品</a>
+      </div>
+      <div>
+        <h4>反馈与支持</h4>
+        <a href="#faq">内容纠错</a><br>
+        <a href="#faq">书架同步说明</a><br>
+        <a href="#contact">商务合作</a><br>
+        <a href="#contact">版权投诉</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 78小说网免费小说网 · 在线阅读服务</span>
+      <span>页面内容为长期维护示例，更新日期 2026/12/24</span>
+    </div>
+  </div>
+</footer>
+
+<div id="toast" role="status" aria-live="polite"></div>
+<button class="to-top" id="toTop" type="button" aria-label="回到顶部">↑</button>
+
+<script>
+(function(){
+  "use strict";
+
+  /* ---------- 数据 ---------- */
+  var BOOKS = [
+    { id:"b1", title:"雾都档案", tag:"悬疑", author:"陆行舟", status:"连载中", desc:"城市连环旧案重启调查，档案员与侧写师沿线索逆向追踪，每一章都在推翻上一层的假设。", likes:2381, cover:"https://images.unsplash.com/photo-1512820790803-83ca734da794?auto=format&fit=crop&w=600&q=70" },
+    { id:"b2", title:"长街星火", tag:"都市", author:"程亦白", status:"连载中", desc:"一间即将关停的深夜食堂，串起六个关于选择与重来的城市故事，节奏明快、烟火气足。", likes:1927, cover:"https://images.unsplash.com/photo-1495446815901-a7297e633e8d?auto=format&fit=crop&w=600&q=70" },
+    { id:"b3", title:"九阙行棋", tag:"历史", author:"顾慕山", status:"连载中", desc:"边关军报与朝堂风向同时逆转，一位年轻谋士在棋盘之外寻找能落子的空位，权谋线收束在即。", likes:3146, cover:"https://images.unsplash.com/photo-1544947950-fa07a98d237f?auto=format&fit=crop&w=600&q=70" },
+    { id:"b4", title:"青冥剑录", tag:"玄幻", author:"裴七", status:"连载中", desc:"少年自边境小镇出发，一路修复断裂的灵脉，剑意与心境同修，长篇东方幻想设定扎实。", likes:2775, cover:"https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=600&q=70" },
+    { id:"b5", title:"南风知我意", tag:"言情", author:"沈栖迟", status:"连载中", desc:"久别重逢的两个人被同一场旧约牵回，情感推进克制而细腻，适合睡前静读。", likes:1638, cover:"https://images.unsplash.com/photo-1476275466078-4007374efbbe?auto=format&fit=crop&w=600&q=70" },
+    { id:"b6", title:"第七夜灯", tag:"悬疑", author:"闻朔", status:"已完结", desc:"钟楼每到第七夜熄灯一次，值夜人留下的手记成为破解循环的关键，全书三百余章完结可追。", likes:2088, cover:"https://images.unsplash.com/photo-1497633762265-9d179a990aa6?auto=format&fit=crop&w=600&q=70" },
+    { id:"b7", title:"白昼方程", tag:"都市", author:"苏怀安", status:"连载中", desc:"一支创业团队在白昼般刺眼的融资压力下做选择，写实向职场叙事，讨论度持续走高。", likes:1452, cover:"https://images.unsplash.com/photo-1524578271613-d550eacf6090?auto=format&fit=crop&w=600&q=70" },
+    { id:"b8", title:"山河往北", tag:"历史", author:"郑长明", status:"连载中", desc:"商队沿北方驿道穿越风雪，沿途账册与信件拼出一个时代的迁徙图景，细节考据用心。", likes:1269, cover:"https://images.unsplash.com/photo-1516979187457-637abb4f9353?auto=format&fit=crop&w=600&q=70" }
+  ];
+
+  /* ---------- 状态 ---------- */
+  var state = {
+    tag: "all",
+    keyword: "",
+    shelf: {},
+    liked: {}
+  };
+
+  var grid = document.getElementById("bookGrid");
+  var emptyHint = document.getElementById("emptyHint");
+  var shelfCount = document.getElementById("shelfCount");
+  var toastEl = document.getElementById("toast");
+
+  /* ---------- Toast ---------- */
+  var toastTimer = null;
+  function toast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add("show");
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove("show"); }, 2000);
+  }
+
+  /* ---------- 渲染书架 ---------- */
+  function render(){
+    var kw = state.keyword.trim().toLowerCase();
+    var list = BOOKS.filter(function(b){
+      var tagOK = state.tag === "all" || b.tag === state.tag;
+      var kwOK = !kw || b.title.toLowerCase().indexOf(kw) > -1 || b.tag.toLowerCase().indexOf(kw) > -1 || b.desc.toLowerCase().indexOf(kw) > -1;
+      return tagOK && kwOK;
+    });
+
+    grid.innerHTML = "";
+    list.forEach(function(b){
+      var card = document.createElement("article");
+      card.className = "book-card";
+
+      var inShelf = !!state.shelf[b.id];
+      var liked = !!state.liked[b.id];
+      var likeNum = b.likes + (liked ? 1 : 0);
+
+      card.innerHTML =
+        '<div class="book-thumb">' +
+          '<img src="' + b.cover + '" alt="《' + b.title + '》' + b.tag + '小说封面，可在78小说网免费小说网在线阅读" loading="lazy" width="600" height="800">' +
+          '<span class="book-tag">' + b.tag + '</span>' +
+        '</div>' +
+        '<div class="book-body">' +
+          '<h3>' + b.title + '</h3>' +
+          '<p class="book-meta">' + b.author + ' · ' + b.status + '</p>' +
+          '<p class="book-desc">' + b.desc + '</p>' +
+          '<div class="book-actions">' +
+            '<button type="button" class="icon-btn js-like' + (liked ? ' on' : '') + '" aria-pressed="' + liked + '" aria-label="为《' + b.title + '》点赞">♥ <span class="like-count">' + likeNum + '</span></button>' +
+            '<button type="button" class="icon-btn js-shelf' + (inShelf ? ' on' : '') + '" aria-pressed="' + inShelf + '" aria-label="收藏《' + b.title + '》到书架">' + (inShelf ? '已收藏' : '收藏') + '</button>' +
+          '</div>' +
+        '</div>';
+
+      card.querySelector(".js-like").addEventListener("click", function(){
+        state.liked[b.id] = !state.liked[b.id];
+        render();
+        toast(state.liked[b.id] ? "已为《" + b.title + "》点赞" : "已取消点赞");
+      });
+
+      card.querySelector(".js-shelf").addEventListener("click", function(){
+        state.shelf[b.id] = !state.shelf[b.id];
+        render();
+        toast(state.shelf[b.id] ? "《" + b.title + "》已加入书架" : "已从书架移除");
+      });
+
+      grid.appendChild(card);
+    });
+
+    emptyHint.hidden = list.length > 0;
+
+    var shelfNum = Object.keys(state.shelf).filter(function(k){ return state.shelf[k]; }).length;
+    shelfCount.textContent = "当前显示 " + list.length + " 部作品" + (shelfNum ? "，已收藏 " + shelfNum + " 部到书架" : "") + "。";
+  }
+
+  /* ---------- 题材标签筛选 ---------- */
+  var chips = document.querySelectorAll(".chip");
+  chips.forEach(function(chip){
+    chip.addEventListener("click", function(){
+      chips.forEach(function(c){ c.setAttribute("aria-pressed", "false"); });
+      chip.setAttribute("aria-pressed", "true");
+      state.tag = chip.getAttribute("data-tag");
+      render();
+    });
+  });
+
+  /* ---------- 搜索过滤 ---------- */
+  var searchInput = document.getElementById("bookSearch");
+  searchInput.addEventListener("input", function(){
+    state.keyword = searchInput.value;
+    render();
+  });
+
+  /* ---------- 移动端导航折叠 ---------- */
+  var navToggle = document.getElementById("navToggle");
+  var mainNav = document.getElementById("mainNav");
+  navToggle.addEventListener("click", function(){
+    var open = mainNav.classList.toggle("open");
+    navToggle.setAttribute("aria-expanded", open ? "true" : "false");
+    navToggle.textContent = open ? "✕ 收起" : "☰ 菜单";
+  });
+  mainNav.addEventListener("click", function(e){
+    if(e.target.tagName === "A" && window.innerWidth <= 768){
+      mainNav.classList.remove("open");
+      navToggle.setAttribute("aria-expanded", "false");
+      navToggle.textContent = "☰ 菜单";
+    }
+  });
+
+  /* ---------- 导航高亮 ---------- */
+  var navLinks = Array.prototype.slice.call(document.querySelectorAll(".main-nav a"));
+  var sections = navLinks.map(function(a){
+    var id = a.getAttribute("href").slice(1);
+    return document.getElementById(id);
+  });
+  if("IntersectionObserver" in window){
+    var navObs = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){
+          var idx = sections.indexOf(en.target);
+          if(idx > -1){
+            navLinks.forEach(function(a){ a.classList.remove("active"); });
+            navLinks[idx].classList.add("active");
+          }
+        }
+      });
+    }, { rootMargin: "-45% 0px -50% 0px" });
+    sections.forEach(function(s){ if(s) navObs.observe(s); });
+  }
+
+  /* ---------- FAQ 折叠 ---------- */
+  document.querySelectorAll(".faq-q").forEach(function(btn){
+    btn.addEventListener("click", function(){
+      var item = btn.parentElement;
+      var panel = item.querySelector(".faq-a");
+      var isOpen = item.classList.contains("open");
+      item.classList.toggle("open", !isOpen);
+      btn.setAttribute("aria-expanded", isOpen ? "false" : "true");
+      panel.style.maxHeight = isOpen ? "0px" : panel.scrollHeight + "px";
+    });
+  });
+
+  /* ---------- 滚动显示动效 ---------- */
+  if("IntersectionObserver" in window){
+    var revealObs = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){
+          en.target.classList.add("in");
+          revealObs.unobserve(en.target);
+        }
+      });
+    }, { threshold: 0.12 });
+    document.querySelectorAll(".reveal").forEach(function(el){ revealObs.observe(el); });
+  } else {
+    document.querySelectorAll(".reveal").forEach(function(el){ el.classList.add("in"); });
+  }
+
+  /* ---------- 回到顶部 ---------- */
+  var toTop = document.getElementById("toTop");
+  window.addEventListener("scroll", function(){
+    toTop.classList.toggle("show", window.scrollY > 420);
+  }, { passive: true });
+  toTop.addEventListener("click", function(){
+    window.scrollTo({ top: 0, behavior: "smooth" });
+  });
+
+  /* ---------- 初始化 ---------- */
+  render();
+})();
+</script>
+</body>
+</html>
