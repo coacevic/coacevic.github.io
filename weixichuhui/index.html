@@ -1,0 +1,805 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>夕雏绘里争第一_夕雏绘里应援联盟_夕雏绘里人气应援指南</title>
+<meta name="description" content="夕雏绘里争第一应援专题页，汇总夕雏绘里最新动态、人气投票进展、舞台名场面与粉丝应援玩法，提供夕雏绘里争第一的投票入口与攻略。">
+<meta name="keywords" content="夕雏绘里争第一,夕雏绘里,人气应援,投票攻略">
+<link rel="canonical" href="https://www.xi-chuhuili-first.example/">
+<meta property="og:title" content="夕雏绘里争第一_夕雏绘里应援联盟_夕雏绘里人气应援指南">
+<meta property="og:description" content="夕雏绘里争第一应援专题，动态、投票、名场面与应援攻略一站汇集。">
+<meta property="og:type" content="website">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "夕雏绘里争第一应援联盟",
+  "alternateName": "夕雏绘里",
+  "url": "https://www.xi-chuhuili-first.example/",
+  "logo": "https://www.xi-chuhuili-first.example/logo.png",
+  "description": "专注夕雏绘里争第一的粉丝应援平台，提供动态资讯、人气投票指导与舞台名场面回顾。",
+  "foundingDate": "2024-03-01",
+  "sameAs": [
+    "https://www.xi-chuhuili-first.example/board",
+    "https://www.xi-chuhuili-first.example/guide"
+  ]
+}
+</script>
+<style>
+:root{
+  --brand:#e4572e;
+  --brand-deep:#b93a17;
+  --brand-soft:#ffe7de;
+  --ink:#1d2433;
+  --ink-2:#3b4659;
+  --ink-3:#65708a;
+  --line:#e4e8f0;
+  --bg:#f6f8fc;
+  --card:#ffffff;
+  --teal:#2f8f83;
+  --gold:#d9a13b;
+  --radius:16px;
+  --shadow:0 6px 22px rgba(29,36,51,.08);
+  --shadow-hover:0 14px 34px rgba(29,36,51,.14);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-deep);text-decoration:none}
+a:hover{text-decoration:underline}
+button{font:inherit;cursor:pointer}
+:focus-visible{outline:3px solid var(--brand);outline-offset:2px;border-radius:6px}
+.wrap{width:min(1140px,92vw);margin-inline:auto}
+
+/* ===== header ===== */
+header.site{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.bar{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:1.18rem;letter-spacing:.02em;color:var(--ink)}
+.logo .mark{
+  width:2.1rem;height:2.1rem;border-radius:10px;flex:0 0 auto;
+  background:linear-gradient(135deg,var(--brand),#f08a5d);
+  color:#fff;display:grid;place-items:center;font-size:.95rem;font-weight:800;
+  box-shadow:0 4px 12px rgba(228,87,46,.35);
+}
+nav.main ul{list-style:none;display:flex;gap:.25rem;margin:0;padding:0}
+nav.main a{
+  display:block;padding:.45rem .8rem;border-radius:999px;
+  color:var(--ink-2);font-size:.95rem;font-weight:600;
+  transition:background .2s,color .2s;
+}
+nav.main a:hover,nav.main a:focus-visible{background:var(--brand-soft);color:var(--brand-deep);text-decoration:none}
+nav.main a.active{background:var(--brand);color:#fff}
+.burger{
+  display:none;border:1px solid var(--line);background:#fff;
+  width:2.6rem;height:2.6rem;border-radius:12px;align-items:center;justify-content:center;
+}
+.burger span{display:block;width:1.15rem;height:2px;background:var(--ink);position:relative}
+.burger span::before,.burger span::after{
+  content:"";position:absolute;left:0;width:1.15rem;height:2px;background:var(--ink);
+  transition:transform .25s;
+}
+.burger span::before{top:-6px}
+.burger span::after{top:6px}
+
+/* ===== hero ===== */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(900px 380px at 12% -10%, #ffd9c9 0%, transparent 60%),
+    radial-gradient(700px 340px at 95% 10%, #d7ecea 0%, transparent 62%),
+    linear-gradient(180deg,#fdfeff,#eff3fa);
+  border-bottom:1px solid var(--line);
+}
+.hero .wrap{
+  display:grid;grid-template-columns:1.05fr .95fr;gap:2.4rem;align-items:center;
+  padding:3.4rem 0 3.6rem;
+}
+.pill{
+  display:inline-flex;align-items:center;gap:.45rem;
+  background:var(--brand-soft);color:var(--brand-deep);
+  font-size:.82rem;font-weight:700;padding:.3rem .8rem;border-radius:999px;
+  border:1px solid rgba(228,87,46,.22);
+}
+h1{
+  font-size:clamp(1.85rem,4.2vw,2.9rem);line-height:1.28;margin:.9rem 0 .8rem;
+  letter-spacing:-.01em;
+}
+h1 em{font-style:normal;color:var(--brand);}
+.sub{color:var(--ink-3);font-size:1.02rem;max-width:36em}
+.cta-row{display:flex;flex-wrap:wrap;gap:.75rem;margin-top:1.5rem}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.5rem;
+  padding:.72rem 1.5rem;border-radius:999px;border:1px solid transparent;
+  font-weight:700;font-size:.98rem;transition:transform .18s,box-shadow .2s,background .2s;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 8px 20px rgba(228,87,46,.28)}
+.btn-primary:hover{background:var(--brand-deep);transform:translateY(-2px);text-decoration:none}
+.btn-ghost{background:#fff;color:var(--ink);border-color:var(--line)}
+.btn-ghost:hover{border-color:var(--brand);color:var(--brand-deep);transform:translateY(-2px);text-decoration:none}
+.hero-stats{display:flex;gap:1.6rem;margin-top:2rem;flex-wrap:wrap}
+.hero-stats div b{display:block;font-size:1.5rem;color:var(--brand-deep);line-height:1.2}
+.hero-stats div span{font-size:.84rem;color:var(--ink-3)}
+.hero-figure{position:relative}
+.hero-figure img{
+  border-radius:22px;box-shadow:var(--shadow-hover);
+  border:1px solid rgba(255,255,255,.8);
+}
+.badge-float{
+  position:absolute;bottom:-14px;left:-10px;
+  background:#fff;border-radius:14px;padding:.7rem 1rem;box-shadow:var(--shadow);
+  font-size:.85rem;font-weight:700;color:var(--ink-2);border:1px solid var(--line);
+  display:flex;align-items:center;gap:.5rem;
+}
+.dot{width:.6rem;height:.6rem;border-radius:50%;background:var(--teal);animation:pulse 1.8s infinite}
+@keyframes pulse{50%{opacity:.35}}
+
+/* ===== sections ===== */
+section{padding:3.4rem 0}
+section:nth-of-type(even){background:#fff;border-block:1px solid var(--line)}
+.sec-head{max-width:62ch;margin-bottom:1.8rem}
+.sec-tag{font-size:.8rem;font-weight:800;color:var(--brand);letter-spacing:.14em;text-transform:uppercase}
+h2{font-size:clamp(1.4rem,2.6vw,1.95rem);margin:.35rem 0 .55rem;line-height:1.35}
+.sec-head p{margin:0;color:var(--ink-3);font-size:.98rem}
+h3{font-size:1.1rem;margin:0 0 .45rem}
+
+.grid{display:grid;gap:1.25rem}
+.g3{grid-template-columns:repeat(3,1fr)}
+.g2{grid-template-columns:repeat(2,1fr)}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.35rem;box-shadow:var(--shadow);
+  transition:transform .22s ease,box-shadow .22s ease,border-color .22s;
+}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow-hover);border-color:rgba(228,87,46,.35)}
+.card .ico{
+  width:2.6rem;height:2.6rem;border-radius:12px;display:grid;place-items:center;
+  background:var(--brand-soft);color:var(--brand-deep);font-weight:800;margin-bottom:.8rem;
+}
+.card p{margin:0;color:var(--ink-3);font-size:.94rem}
+
+/* 动态列表 */
+.news{display:grid;grid-template-columns:1.25fr 1fr;gap:1.6rem;align-items:start}
+.news-lead{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  box-shadow:var(--shadow);transition:transform .22s,box-shadow .22s;
+}
+.news-lead:hover{transform:translateY(-4px);box-shadow:var(--shadow-hover)}
+.news-lead img{aspect-ratio:16/9;object-fit:cover}
+.news-lead .body{padding:1.25rem 1.35rem 1.4rem}
+.news-lead time{font-size:.82rem;color:var(--ink-3);font-weight:600}
+.news-list{list-style:none;margin:0;padding:0;display:grid;gap:.8rem}
+.news-list li{
+  background:#fff;border:1px solid var(--line);border-radius:14px;
+  padding:.95rem 1.1rem;transition:border-color .2s,transform .2s,box-shadow .2s;
+}
+.news-list li:hover{border-color:rgba(228,87,46,.4);transform:translateX(4px);box-shadow:var(--shadow)}
+.news-list li b{display:block;font-size:.96rem}
+.news-list li span{font-size:.83rem;color:var(--ink-3)}
+
+/* 时间线 */
+.timeline{list-style:none;margin:0;padding:0;position:relative}
+.timeline::before{
+  content:"";position:absolute;left:.62rem;top:.4rem;bottom:.4rem;width:2px;
+  background:linear-gradient(180deg,var(--brand),#f0b9a4);
+}
+.timeline li{position:relative;padding:0 0 1.3rem 2.2rem}
+.timeline li::before{
+  content:"";position:absolute;left:.25rem;top:.62rem;width:.8rem;height:.8rem;border-radius:50%;
+  background:#fff;border:3px solid var(--brand);box-shadow:0 0 0 3px #fff;
+}
+.timeline li:last-child{padding-bottom:0}
+.timeline .when{font-size:.8rem;font-weight:800;color:var(--brand-deep);letter-spacing:.03em}
+.timeline p{margin:.15rem 0 0;color:var(--ink-3);font-size:.93rem}
+
+/* 投票面板 */
+.vote-panel{
+  background:linear-gradient(135deg,#fff5f1,#ffffff 55%);
+  border:1px solid #ffd4c5;border-radius:20px;padding:1.7rem;box-shadow:var(--shadow);
+}
+.vote-row{display:grid;gap:1.05rem}
+.vote-item .top{display:flex;justify-content:space-between;align-items:baseline;gap:1rem;margin-bottom:.35rem}
+.vote-item .name{font-weight:700;font-size:.97rem}
+.vote-item .pct{font-variant-numeric:tabular-nums;color:var(--brand-deep);font-weight:800;font-size:.92rem}
+.bar{height:.62rem;border-radius:999px;background:#f1e3dd;overflow:hidden}
+.bar i{
+  display:block;height:100%;border-radius:999px;
+  background:linear-gradient(90deg,var(--brand),#f4a261);
+  width:0;transition:width 1s cubic-bezier(.2,.7,.3,1);
+}
+.self .bar i{background:linear-gradient(90deg,var(--teal),#63b8ac)}
+.vote-actions{display:flex;flex-wrap:wrap;gap:.7rem;align-items:center;margin-top:1.4rem}
+.btn-like{
+  display:inline-flex;align-items:center;gap:.5rem;background:#fff;border:1px solid var(--line);
+  padding:.6rem 1.1rem;border-radius:999px;font-weight:700;color:var(--ink-2);transition:all .2s;
+}
+.btn-like:hover{border-color:var(--brand);color:var(--brand-deep)}
+.btn-like.liked{background:var(--brand);border-color:var(--brand);color:#fff}
+.btn-like .num{font-variant-numeric:tabular-nums}
+.fav.on{background:var(--gold);border-color:var(--gold);color:#fff}
+.note{font-size:.84rem;color:var(--ink-3)}
+
+/* 筛选与画廊 */
+.filters{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1.3rem}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  padding:.4rem 1rem;border-radius:999px;font-size:.88rem;font-weight:600;
+  transition:all .2s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-deep)}
+.chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff}
+.gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:1.1rem}
+.shot{
+  margin:0;background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;box-shadow:var(--shadow);transition:transform .22s,box-shadow .22s;
+}
+.shot:hover{transform:translateY(-5px);box-shadow:var(--shadow-hover)}
+.shot img{aspect-ratio:4/3;object-fit:cover;width:100%}
+.shot figcaption{padding:.85rem 1rem 1rem;font-size:.9rem;color:var(--ink-3)}
+.shot figcaption b{display:block;color:var(--ink);font-size:.96rem;margin-bottom:.15rem}
+.shot.hide{display:none}
+
+/* 搜索 */
+.search-box{display:flex;gap:.6rem;margin-bottom:1.2rem;flex-wrap:wrap}
+.search-box input{
+  flex:1 1 240px;padding:.75rem 1.05rem;border-radius:999px;border:1px solid var(--line);
+  background:#fff;font-size:.95rem;color:var(--ink);
+}
+.search-box input:focus{border-color:var(--brand);outline:none;box-shadow:0 0 0 3px rgba(228,87,46,.15)}
+.hint{font-size:.85rem;color:var(--ink-3);margin:0 0 1rem}
+.faq{display:grid;gap:.7rem}
+details.q{
+  background:#fff;border:1px solid var(--line);border-radius:14px;padding:.95rem 1.1rem;
+  transition:border-color .2s,box-shadow .2s;
+}
+details.q[open]{border-color:rgba(228,87,46,.45);box-shadow:var(--shadow)}
+details.q summary{
+  list-style:none;cursor:pointer;font-weight:700;font-size:.97rem;display:flex;
+  justify-content:space-between;align-items:center;gap:1rem;
+}
+details.q summary::-webkit-details-marker{display:none}
+details.q summary::after{content:"＋";color:var(--brand);font-weight:800;transition:transform .2s}
+details.q[open] summary::after{content:"－"}
+details.q p{margin:.7rem 0 0;color:var(--ink-3);font-size:.93rem}
+
+/* footer */
+footer.site{
+  background:#182130;color:#c6cfdf;padding:2.6rem 0 1.5rem;margin-top:0;
+}
+footer.site .cols{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:1.8rem}
+footer.site h4{color:#fff;font-size:1rem;margin:0 0 .7rem}
+footer.site p{margin:0;font-size:.9rem;color:#9aa7bd}
+footer.site ul{list-style:none;padding:0;margin:0;display:grid;gap:.45rem}
+footer.site ul a{color:#c6cfdf;font-size:.9rem}
+footer.site ul a:hover{color:#fff}
+footer .bottom{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:1.8rem;padding-top:1.1rem;
+  display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.83rem;color:#8b98ae;
+}
+
+/* toast */
+#toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,1.4rem);
+  background:var(--ink);color:#fff;padding:.7rem 1.3rem;border-radius:999px;
+  font-size:.9rem;font-weight:600;box-shadow:var(--shadow-hover);
+  opacity:0;pointer-events:none;transition:opacity .28s,transform .28s;z-index:99;
+}
+#toast.show{opacity:1;transform:translate(-50%,0)}
+
+#topBtn{
+  position:fixed;right:1.2rem;bottom:1.6rem;width:2.9rem;height:2.9rem;border-radius:50%;
+  border:1px solid var(--line);background:#fff;color:var(--brand-deep);font-size:1.1rem;font-weight:800;
+  box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:80;
+}
+#topBtn.show{opacity:1;pointer-events:auto}
+#topBtn:hover{transform:translateY(-3px)}
+
+/* ===== 响应式 ===== */
+@media (max-width:1024px){
+  .hero .wrap{grid-template-columns:1fr;gap:1.8rem;padding:2.6rem 0 2.8rem}
+  .g3{grid-template-columns:repeat(2,1fr)}
+  .gallery{grid-template-columns:repeat(2,1fr)}
+  .news{grid-template-columns:1fr}
+  footer.site .cols{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  nav.main{
+    position:absolute;left:0;right:0;top:100%;
+    background:#fff;border-bottom:1px solid var(--line);
+    max-height:0;overflow:hidden;transition:max-height .3s ease;
+    box-shadow:var(--shadow);
+  }
+  nav.main.open{max-height:26rem}
+  nav.main ul{flex-direction:column;padding:.6rem .9rem 1rem;gap:.2rem}
+  nav.main a{padding:.7rem .9rem;border-radius:12px}
+  .burger{display:inline-flex}
+  .g3,.g2{grid-template-columns:1fr}
+  .gallery{grid-template-columns:1fr}
+  section{padding:2.4rem 0}
+  footer.site .cols{grid-template-columns:1fr}
+  .hero-stats{gap:1.2rem}
+  .badge-float{position:static;margin-top:.9rem;display:inline-flex}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site">
+  <div class="wrap bar">
+    <a class="logo" href="#top" aria-label="夕雏绘里争第一 应援联盟首页">
+      <span class="mark" aria-hidden="true">夕</span>
+      <span>夕雏绘里争第一</span>
+    </a>
+    <button class="burger" id="burger" aria-label="展开导航菜单" aria-expanded="false" aria-controls="navMain">
+      <span aria-hidden="true"></span>
+    </button>
+    <nav class="main" id="navMain" aria-label="主导航">
+      <ul>
+        <li><a href="#about" class="active">关于应援</a></li>
+        <li><a href="#news">最新动态</a></li>
+        <li><a href="#vote">投票进度</a></li>
+        <li><a href="#gallery">舞台瞬间</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- 首屏 -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap">
+      <div>
+        <span class="pill">◆ 应援联盟 · 第 4 赛季进行中</span>
+        <h1 id="heroTitle">为<em>夕雏绘里</em>而来，这一次我们要争第一</h1>
+        <p class="sub">夕雏绘里争第一，不只是一句口号。这里汇集她的舞台名场面、人气投票实况与粉丝应援攻略，让每一份支持都落到具体行动上——投出你的一票，写下你的应援留言，把属于她的第一留下来。</p>
+        <div class="cta-row">
+          <a class="btn btn-primary" href="#vote">查看投票进度</a>
+          <a class="btn btn-ghost" href="#about">了解应援玩法</a>
+        </div>
+        <div class="hero-stats">
+          <div><b>128,640</b><span>累计应援票数</span></div>
+          <div><b>26</b><span>线下应援场次</span></div>
+          <div><b>9.4</b><span>粉丝满意度评分</span></div>
+        </div>
+      </div>
+      <div class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1516450360452-9312f5e86fc7?auto=format&fit=crop&w=900&q=70" width="900" height="640" loading="eager" alt="夕雏绘里在追光下的舞台演出瞬间，暖色灯光映亮裙摆">
+        <div class="badge-float"><span class="dot" aria-hidden="true"></span><span>本周新增应援票 3,412</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 关于应援 -->
+  <section id="about" aria-labelledby="aboutTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-tag">About</span>
+        <h2 id="aboutTitle">夕雏绘里争第一，到底是什么样的应援</h2>
+        <p>我们把零散的喜爱，整理成可持续、可复盘、有温度的三条路径：看、投、传。散是满天星，聚起来才够亮。</p>
+      </div>
+      <div class="grid g3">
+        <article class="card">
+          <div class="ico" aria-hidden="true">看</div>
+          <h3>认真看她的每一场</h3>
+          <p>从年度舞台到小剧场 live，逐场记录夕雏绘里的状态变化与情绪起伏，把每一次谢幕都变成可回味的档案，让后来的新粉也能找到入口。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">投</div>
+          <h3>投票讲方法，不讲乱冲</h3>
+          <p>夕雏绘里争第一的关键在节奏：分时段投、避开高峰拥堵、留足余票应对冲刺轮次。联盟整理出每日时间表，照着做，效率翻倍。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">传</div>
+          <h3>把好内容传出去</h3>
+          <p>高质量的舞台切片与应援图文，是让路人认识夕雏绘里最快的方式。我们不刷屏，只做值得被转发的分享，让口碑自然生长。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 最新动态 -->
+  <section id="news" aria-labelledby="newsTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-tag">Updates</span>
+        <h2 id="newsTitle">夕雏绘里最新动态与人气走势</h2>
+        <p>每一周的排名变化、现场反馈与训练花絮，都会在这里汇总，帮助你判断下一步该把力气用在哪儿。</p>
+      </div>
+      <div class="news">
+        <article class="news-lead">
+          <img src="https://images.unsplash.com/photo-1493225457124-a3eb161ffa5f?auto=format&fit=crop&w=900&q=70" width="900" height="506" loading="lazy" alt="夕雏绘里在排练厅等候上场，手持麦克风专注调整呼吸">
+          <div class="body">
+            <time datetime="2026-12-22">2026 年 12 月 22 日</time>
+            <h3>季度总评第一轮：夕雏绘里暂时领跑，但差距不足 800 票</h3>
+            <p>第一轮投票结束后，夕雏绘里以微弱优势暂居首位。评审团点评提到，她在《风起时》中的情绪递进比上一季度更稳，中段留白处理得更克制。联盟提醒：领先只代表此刻，冲刺阶段才是决定名次的关键，建议成员把余票集中放在周六晚间时段。</p>
+          </div>
+        </article>
+        <ul class="news-list">
+          <li><b>冬季特别舞台预告发布</b><span>2026-12-20 · 曲目单与服装主题已确认</span></li>
+          <li><b>应援手幅设计稿投票完成</b><span>2026-12-18 · 暖橙配色方案以 62% 得票率胜出</span></li>
+          <li><b>新粉入门手册更新至 2.3 版</b><span>2026-12-15 · 新增投票时段示意图</span></li>
+          <li><b>线下应援第 26 场顺利落幕</b><span>2026-12-12 · 现场共完成 4,208 次助力</span></li>
+          <li><b>安可环节片段播放量破 40 万</b><span>2026-12-09 · 夕雏绘里争第一话题持续升温</span></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- 投票进度 -->
+  <section id="vote" aria-labelledby="voteTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-tag">Voting</span>
+        <h2 id="voteTitle">实时投票进度与应援互动</h2>
+        <p>数据每小时刷新一次，最后的差距往往就在几百票之间。你的每一票、每一个赞，都会被认真计算。</p>
+      </div>
+      <div class="vote-panel">
+        <div class="vote-row" id="voteRow">
+          <div class="vote-item self" data-base="38.6">
+            <div class="top"><span class="name">夕雏绘里</span><span class="pct">38.6%</span></div>
+            <div class="bar"><i></i></div>
+          </div>
+          <div class="vote-item" data-base="34.2">
+            <div class="top"><span class="name">白川凛</span><span class="pct">34.2%</span></div>
+            <div class="bar"><i></i></div>
+          </div>
+          <div class="vote-item" data-base="15.9">
+            <div class="top"><span class="name">北原沙耶</span><span class="pct">15.9%</span></div>
+            <div class="bar"><i></i></div>
+          </div>
+          <div class="vote-item" data-base="11.3">
+            <div class="top"><span class="name">其他参评成员</span><span class="pct">11.3%</span></div>
+            <div class="bar"><i></i></div>
+          </div>
+        </div>
+        <div class="vote-actions">
+          <button class="btn-like" id="likeBtn" aria-live="polite">
+            <span aria-hidden="true">♥</span> 为夕雏绘里点赞 <span class="num" id="likeNum">12,486</span>
+          </button>
+          <button class="btn-like fav" id="favBtn" aria-pressed="false">
+            <span aria-hidden="true">☆</span> <span id="favText">收藏本页</span>
+          </button>
+          <button class="btn-like" id="shareBtn">
+            <span aria-hidden="true">↗</span> 分享链接
+          </button>
+          <span class="note" id="voteNote">距下一轮投票关闭还有 2 天 6 小时。</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 应援节奏时间线 -->
+  <section aria-labelledby="planTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-tag">Schedule</span>
+        <h2 id="planTitle">夕雏绘里争第一的四周应援节奏</h2>
+        <p>把力气用在正确的时间点，是争第一最实在的技巧。以下安排经过三个赛季的验证，可直接照着执行。</p>
+      </div>
+      <ol class="timeline">
+        <li>
+          <span class="when">第 1 周 · 蓄力</span>
+          <p>以内容扩散为主，集中发布夕雏绘里过往舞台的高光片段，扩大基础盘。此时不必急于冲票，重点是让更多人第一次看见她的舞台表现力。</p>
+        </li>
+        <li>
+          <span class="when">第 2 周 · 铺量</span>
+          <p>进入日常投票节奏，每天固定在三个时段完成任务票，联盟统一登记进度。手幅与应援色物料同步发放，维持话题温度。</p>
+        </li>
+        <li>
+          <span class="when">第 3 周 · 拉差</span>
+          <p>关键周。利用评审团反馈做二次传播，重点回应此前被指出不足的环节，用新的舞台呈现证明进步，让观望者愿意转为支持者。</p>
+        </li>
+        <li>
+          <span class="when">第 4 周 · 冲刺</span>
+          <p>余票集中投放，错峰使用，避免集中在最后两小时。现场应援与线上助力同步进行，这也是夕雏绘里争第一最见分晓的阶段。</p>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- 舞台瞬间 -->
+  <section id="gallery" aria-labelledby="galleryTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-tag">Moments</span>
+        <h2 id="galleryTitle">值得反复回看的夕雏绘里舞台瞬间</h2>
+        <p>按主题筛选，找到最容易打动你的那一帧。每一张图背后，都是一次完整的表达。</p>
+      </div>
+      <div class="filters" role="group" aria-label="舞台瞬间分类筛选">
+        <button class="chip" data-filter="all" aria-pressed="true">全部</button>
+        <button class="chip" data-filter="stage" aria-pressed="false">主舞台</button>
+        <button class="chip" data-filter="rehearsal" aria-pressed="false">排练厅</button>
+        <button class="chip" data-filter="offline" aria-pressed="false">线下应援</button>
+      </div>
+      <div class="gallery" id="galleryGrid">
+        <figure class="shot" data-cat="stage">
+          <img src="https://images.unsplash.com/photo-1540039155733-5bb30b53aa14?auto=format&fit=crop&w=700&q=70" width="700" height="525" loading="lazy" alt="夕雏绘里在主舞台中央演唱，追光从头顶落下">
+          <figcaption><b>《风起时》副歌</b>中段留白处理干净，情绪推到顶点的瞬间被定格。</figcaption>
+        </figure>
+        <figure class="shot" data-cat="rehearsal">
+          <img src="https://images.unsplash.com/photo-1518609878373-06d740f60d8b?auto=format&fit=crop&w=700&q=70" width="700" height="525" loading="lazy" alt="夕雏绘里在排练厅对镜练习动作，地板上摊着曲目单">
+          <figcaption><b>排练厅的午后</b>反复确认走位细节，直到每个转身都落在节拍上。</figcaption>
+        </figure>
+        <figure class="shot" data-cat="offline">
+          <img src="https://images.unsplash.com/photo-1470229722913-7c0e2dbbafd3?auto=format&fit=crop&w=700&q=70" width="700" height="525" loading="lazy" alt="线下应援现场，粉丝举起橙色手幅齐声喊出夕雏绘里争第一">
+          <figcaption><b>第 26 场线下应援</b>橙色手幅铺满看台，口号整齐得让人起鸡皮疙瘩。</figcaption>
+        </figure>
+        <figure class="shot" data-cat="stage">
+          <img src="https://images.unsplash.com/photo-1501386761578-eac5c94b800a?auto=format&fit=crop&w=700&q=70" width="700" height="525" loading="lazy" alt="夕雏绘里安可环节向观众挥手，舞台灯光转为柔和暖调">
+          <figcaption><b>安可返场</b>谢幕后的那声“再来一首”，成了整场最热烈的记忆。</figcaption>
+        </figure>
+        <figure class="shot" data-cat="rehearsal">
+          <img src="https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?auto=format&fit=crop&w=700&q=70" width="700" height="525" loading="lazy" alt="夕雏绘里录制人声小样，耳机与台本放在调音台旁">
+          <figcaption><b>人声小样录制</b>调整气息与咬字，只为把最自然的那一版交给舞台。</figcaption>
+        </figure>
+        <figure class="shot" data-cat="offline">
+          <img src="https://images.unsplash.com/photo-1492684223066-81342ee5ff30?auto=format&fit=crop&w=700&q=70" width="700" height="525" loading="lazy" alt="粉丝在现场用手机记录应援时刻，前景是橙色应援灯牌">
+          <figcaption><b>记录与传递</b>每个举起手机的人，都是让夕雏绘里争第一被更多人听见的一环。</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ + 搜索 -->
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-tag">FAQ</span>
+        <h2 id="faqTitle">夕雏绘里应援常见问题</h2>
+        <p>先把规则弄明白，行动才不会白费。输入关键词可以快速筛选相关问题。</p>
+      </div>
+      <div class="search-box">
+        <label class="sr-only" for="faqSearch" style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)">搜索问题</label>
+        <input type="search" id="faqSearch" placeholder="输入关键词，如“投票”“应援”“周边”" autocomplete="off">
+        <button class="btn btn-ghost" id="faqReset" type="button">重置</button>
+      </div>
+      <p class="hint" id="searchHint">共 5 个问题，当前显示 5 条。</p>
+      <div class="faq" id="faqList">
+        <details class="q" open>
+          <summary>新人该从哪里开始参与夕雏绘里争第一？</summary>
+          <p>从“看”开始。先补完最近两场完整舞台，理解她的表达方式；再按联盟公布的时间表建立日常投票习惯。不必一开始就追求高强度，稳定参与一个月，你自然会知道该在哪个环节加码。</p>
+        </details>
+        <details class="q">
+          <summary>投票时段怎么安排效率最高？</summary>
+          <p>建议避开每晚 20:00 至 22:00 的拥堵高峰，选择清晨与午后两个相对宽松的时段完成基础票，把余票留到周末冲刺批次使用，这样计数更稳定，也更容易观察到实时排名的变化。</p>
+        </details>
+        <details class="q">
+          <summary>应援色与周边有什么规范吗？</summary>
+          <p>应援主色为暖橙，辅助色为青绿，寓意热烈与沉静并存。线下场合请使用联盟统一发布的手幅与灯牌样式，避免遮挡其他观众视线，也请不要携带超出尺寸限制的物料入场。</p>
+        </details>
+        <details class="q">
+          <summary>线上分享会不会打扰到别人？</summary>
+          <p>我们提倡“少而精”。每天挑选一条你自己真正喜欢的舞台片段或点评分享出去，配上简短的感受即可，切忌短时间内大量重复刷屏。真实的口碑比数量更有说服力。</p>
+        </details>
+        <details class="q">
+          <summary>如果名次暂时落后该怎么办？</summary>
+          <p>先看差距，再定节奏。小幅落后可以靠日常票稳步追平，差距较大则需要集中内容传播扩大支持面。联盟会在每轮结束后公布分段数据，帮助成员判断该铺量还是该冲刺。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="cols">
+      <div>
+        <h4>夕雏绘里争第一应援联盟</h4>
+        <p>成立于 2024 年，专注整理夕雏绘里的舞台档案、投票数据与应援方法。我们相信，克制而有秩序的支持，才配得上她的舞台。</p>
+      </div>
+      <div>
+        <h4>快速导航</h4>
+        <ul>
+          <li><a href="#about">关于应援</a></li>
+          <li><a href="#news">最新动态</a></li>
+          <li><a href="#vote">投票进度</a></li>
+          <li><a href="#gallery">舞台瞬间</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>参与方式</h4>
+        <ul>
+          <li><a href="#vote">每日投票时间表</a></li>
+          <li><a href="#gallery">素材分享规范</a></li>
+          <li><a href="#faq">线下应援指南</a></li>
+          <li><a href="#news">周度排名播报</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="bottom">
+      <span>© 2026 夕雏绘里争第一应援联盟 · 内容仅供粉丝交流参考</span>
+      <span>更新时间：2026 年 12 月 24 日</span>
+    </div>
+  </div>
+</footer>
+
+<button id="topBtn" aria-label="回到页面顶部">↑</button>
+<div id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* ---- 移动端导航折叠 ---- */
+  var burger = document.getElementById('burger');
+  var nav = document.getElementById('navMain');
+  burger.addEventListener('click', function(){
+    var open = nav.classList.toggle('open');
+    burger.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  nav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      nav.classList.remove('open');
+      burger.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* ---- Toast ---- */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* ---- 投票进度条动画 ---- */
+  function drawBars(){
+    document.querySelectorAll('.vote-item').forEach(function(item){
+      var base = parseFloat(item.dataset.base) || 0;
+      var bar = item.querySelector('.bar i');
+      bar.style.width = Math.min(base, 100) + '%';
+    });
+  }
+  if('IntersectionObserver' in window){
+    var voteSection = document.getElementById('vote');
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){ drawBars(); io.disconnect(); }
+      });
+    }, {threshold:.25});
+    io.observe(voteSection);
+  } else {
+    drawBars();
+  }
+
+  /* ---- 点赞数字变化 ---- */
+  var likeBtn = document.getElementById('likeBtn');
+  var likeNum = document.getElementById('likeNum');
+  var liked = false;
+  var baseLikes = 12486;
+  likeBtn.addEventListener('click', function(){
+    liked = !liked;
+    likeBtn.classList.toggle('liked', liked);
+    baseLikes += liked ? 1 : -1;
+    likeNum.textContent = baseLikes.toLocaleString('en-US');
+    showToast(liked ? '感谢支持，已为夕雏绘里点赞' : '已取消点赞');
+  });
+
+  /* ---- 收藏状态切换 ---- */
+  var favBtn = document.getElementById('favBtn');
+  var favText = document.getElementById('favText');
+  var favIcon = favBtn.querySelector('span:first-child');
+  var faved = false;
+  favBtn.addEventListener('click', function(){
+    faved = !faved;
+    favBtn.classList.toggle('on', faved);
+    favBtn.setAttribute('aria-pressed', faved ? 'true' : 'false');
+    favText.textContent = faved ? '已收藏' : '收藏本页';
+    favIcon.textContent = faved ? '★' : '☆';
+    showToast(faved ? '已收藏，随时回来查看投票进度' : '已取消收藏');
+  });
+
+  /* ---- 分享 / 复制链接 ---- */
+  var shareBtn = document.getElementById('shareBtn');
+  shareBtn.addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('链接已复制，分享给同好一起支持');
+      }).catch(function(){
+        showToast('复制失败，请手动复制地址栏链接');
+      });
+    } else {
+      showToast('请复制地址栏链接分享给同好');
+    }
+  });
+
+  /* ---- 画廊标签筛选 ---- */
+  var chips = document.querySelectorAll('.chip');
+  var shots = document.querySelectorAll('.shot');
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+      chip.setAttribute('aria-pressed','true');
+      var f = chip.dataset.filter;
+      var shown = 0;
+      shots.forEach(function(s){
+        var match = (f === 'all' || s.dataset.cat === f);
+        s.classList.toggle('hide', !match);
+        if(match) shown++;
+      });
+      showToast('已筛选：显示 ' + shown + ' 个舞台瞬间');
+    });
+  });
+
+  /* ---- FAQ 搜索过滤 ---- */
+  var faqSearch = document.getElementById('faqSearch');
+  var faqReset = document.getElementById('faqReset');
+  var faqItems = Array.prototype.slice.call(document.querySelectorAll('#faqList details.q'));
+  var searchHint = document.getElementById('searchHint');
+  function applySearch(){
+    var q = faqSearch.value.trim().toLowerCase();
+    var count = 0;
+    faqItems.forEach(function(item){
+      var text = item.textContent.toLowerCase();
+      var match = q === '' || text.indexOf(q) > -1;
+      item.style.display = match ? '' : 'none';
+      if(match){ count++; if(q !== '') item.open = true; }
+    });
+    searchHint.textContent = '共 ' + faqItems.length + ' 个问题，当前显示 ' + count + ' 条。';
+  }
+  faqSearch.addEventListener('input', applySearch);
+  faqReset.addEventListener('click', function(){
+    faqSearch.value = '';
+    applySearch();
+    faqSearch.focus();
+  });
+  applySearch();
+
+  /* ---- 回到顶部 ---- */
+  var topBtn = document.getElementById('topBtn');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420){ topBtn.classList.add('show'); }
+    else { topBtn.classList.remove('show'); }
+  }, {passive:true});
+  topBtn.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* ---- 导航高亮 ---- */
+  var links = Array.prototype.slice.call(document.querySelectorAll('nav.main a'));
+  var ids = links.map(function(a){ return a.getAttribute('href').slice(1); });
+  if('IntersectionObserver' in window){
+    var secIO = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){
+          links.forEach(function(a){ a.classList.remove('active'); });
+          var idx = ids.indexOf(en.target.id);
+          if(idx > -1) links[idx].classList.add('active');
+        }
+      });
+    }, {rootMargin:'-45% 0px -50% 0px'});
+    ids.forEach(function(id){
+      var el = document.getElementById(id);
+      if(el) secIO.observe(el);
+    });
+  }
+})();
+</script>
+</body>
+</html>
