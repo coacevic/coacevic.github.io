@@ -1,0 +1,888 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>78m打扑克_78m打扑克牌技巧_78m线上扑克娱乐</title>
+<meta name="description" content="78m打扑克是专注线上棋牌娱乐的品牌站点，提供打扑克技巧解析、牌局复盘、趣味赛事资讯与安全合规的娱乐体验，随时畅玩。">
+<link rel="canonical" href="https://www.78m-puke.example/">
+<meta name="theme-color" content="#12324f">
+<meta property="og:title" content="78m打扑克_78m打扑克牌技巧_78m线上扑克娱乐">
+<meta property="og:description" content="78m打扑克品牌官网，提供打扑克技巧解析、牌局复盘与扑克娱乐资讯。">
+<meta property="og:type" content="website">
+<style>
+:root{
+  --brand:#1c5d8a;
+  --brand-deep:#12324f;
+  --brand-light:#3f8fbf;
+  --accent:#e8a33d;
+  --accent-soft:#fbe7c6;
+  --ink:#1a2733;
+  --ink-soft:#4c5f70;
+  --line:#dbe5ee;
+  --bg:#f5f9fc;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 8px 28px rgba(18,50,79,.10);
+  --maxw:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:clamp(15px,.92rem + .25vw,17px);
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover{text-decoration:underline}
+button{font-family:inherit;cursor:pointer}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+
+/* ===== 顶部导航 ===== */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav-wrap{
+  max-width:var(--maxw);margin:0 auto;
+  display:flex;align-items:center;justify-content:space-between;
+  gap:1rem;padding:.7rem 1.1rem;
+}
+.logo{
+  font-size:1.28rem;font-weight:800;letter-spacing:.5px;
+  color:var(--brand-deep);
+  display:flex;align-items:center;gap:.5rem;
+  text-decoration:none;
+}
+.logo:hover{text-decoration:none}
+.logo-mark{
+  width:34px;height:34px;flex:0 0 auto;border-radius:9px;
+  background:linear-gradient(140deg,var(--brand),var(--brand-light));
+  color:#fff;display:grid;place-items:center;font-size:.95rem;font-weight:800;
+}
+.nav-toggle{
+  display:none;
+  border:1px solid var(--line);background:#fff;color:var(--brand-deep);
+  border-radius:10px;padding:.45rem .7rem;font-size:.92rem;font-weight:600;
+}
+.site-nav ul{list-style:none;display:flex;gap:.2rem;margin:0;padding:0;flex-wrap:wrap}
+.site-nav a{
+  display:block;padding:.42rem .78rem;border-radius:9px;
+  color:var(--ink-soft);font-weight:600;font-size:.94rem;
+  transition:background .2s,color .2s;
+}
+.site-nav a:hover{background:#eaf3fa;color:var(--brand-deep);text-decoration:none}
+.site-nav a.is-active{background:var(--brand);color:#fff}
+
+/* ===== 首屏 ===== */
+.hero{
+  position:relative;
+  color:#eff7fd;
+  background:
+    linear-gradient(120deg,rgba(18,50,79,.94) 8%,rgba(28,93,138,.86) 55%,rgba(63,143,191,.80) 100%),
+    radial-gradient(circle at 78% 22%,#2f7cb2 0%,transparent 55%),
+    #12324f;
+  overflow:hidden;
+}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background-image:radial-gradient(rgba(255,255,255,.14) 1px,transparent 1px);
+  background-size:26px 26px;opacity:.5;pointer-events:none;
+}
+.hero-inner{
+  position:relative;z-index:2;
+  max-width:var(--maxw);margin:0 auto;
+  padding:clamp(3rem,7vw,5.6rem) 1.1rem clamp(2.6rem,6vw,4.4rem);
+  display:grid;grid-template-columns:1.15fr .85fr;gap:2.4rem;align-items:center;
+}
+.hero h1{
+  font-size:clamp(1.9rem,1.1rem + 3.2vw,3.1rem);
+  line-height:1.28;margin:0 0 1rem;font-weight:800;letter-spacing:.4px;
+}
+.hero h1 em{font-style:normal;color:var(--accent)}
+.hero p.lead{
+  margin:0 0 1.7rem;font-size:clamp(15px,.9rem + .4vw,18px);
+  color:#cfe4f4;max-width:38em;
+}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.45rem;
+  padding:.75rem 1.35rem;border-radius:11px;font-weight:700;font-size:.98rem;
+  border:1px solid transparent;transition:transform .18s,box-shadow .2s,background .2s,color .2s;
+}
+.btn-primary{background:var(--accent);color:#2a1c05;box-shadow:0 6px 18px rgba(232,163,61,.32)}
+.btn-primary:hover{background:#f2b556;transform:translateY(-2px);text-decoration:none}
+.btn-ghost{background:rgba(255,255,255,.10);color:#eaf4fc;border-color:rgba(255,255,255,.34)}
+.btn-ghost:hover{background:rgba(255,255,255,.20);transform:translateY(-2px);text-decoration:none}
+
+.hero-cards{display:grid;gap:.9rem}
+.hero-card{
+  background:rgba(255,255,255,.10);
+  border:1px solid rgba(255,255,255,.22);
+  border-radius:var(--radius);padding:1rem 1.1rem;
+  backdrop-filter:blur(4px);
+}
+.hero-card b{display:block;font-size:1.05rem;color:#fff}
+.hero-card span{font-size:.9rem;color:#c3dcf0}
+
+.hero-stats{
+  max-width:var(--maxw);margin:0 auto;padding:0 1.1rem 2.6rem;
+  display:flex;gap:2.2rem;flex-wrap:wrap;position:relative;z-index:2;
+}
+.hero-stats div b{display:block;font-size:1.5rem;color:#fff;font-weight:800}
+.hero-stats div span{font-size:.86rem;color:#b7d3e8}
+
+/* ===== 通用区块 ===== */
+.section{max-width:var(--maxw);margin:0 auto;padding:clamp(2.6rem,5vw,4.2rem) 1.1rem}
+.section-head{margin-bottom:1.8rem;max-width:46em}
+.section-head h2{
+  font-size:clamp(1.4rem,.9rem + 1.6vw,2.05rem);
+  margin:0 0 .6rem;color:var(--brand-deep);font-weight:800;letter-spacing:.3px;
+}
+.section-head p{margin:0;color:var(--ink-soft)}
+.eyebrow{
+  display:inline-block;font-size:.8rem;font-weight:700;letter-spacing:1.6px;
+  color:var(--brand);background:#e7f1f9;padding:.25rem .7rem;border-radius:99px;margin-bottom:.7rem;
+}
+
+/* ===== 关于 ===== */
+.about-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:2.2rem;align-items:center}
+.about-media img{border-radius:var(--radius);box-shadow:var(--shadow)}
+.about-list{list-style:none;margin:1.1rem 0 0;padding:0;display:grid;gap:.7rem}
+.about-list li{
+  display:flex;gap:.7rem;align-items:flex-start;
+  background:var(--card);border:1px solid var(--line);border-radius:11px;padding:.7rem .9rem;
+}
+.about-list li::before{
+  content:"◆";color:var(--accent);font-size:.8rem;line-height:1.9;flex:0 0 auto;
+}
+
+/* ===== 筛选 ===== */
+.filter-bar{
+  display:flex;flex-wrap:wrap;gap:.7rem;align-items:center;
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:.9rem 1rem;margin-bottom:1.5rem;
+}
+.filter-bar input[type="search"]{
+  flex:1 1 240px;min-width:0;
+  padding:.6rem .9rem;border:1px solid var(--line);border-radius:10px;
+  font-size:.95rem;background:#fbfdff;color:var(--ink);
+}
+.filter-bar input[type="search"]:focus{border-color:var(--brand-light);outline:2px solid #cfe4f4}
+.tag-group{display:flex;flex-wrap:wrap;gap:.45rem}
+.tag-btn{
+  border:1px solid var(--line);background:#fff;color:var(--ink-soft);
+  border-radius:99px;padding:.34rem .85rem;font-size:.86rem;font-weight:600;
+  transition:all .18s;
+}
+.tag-btn:hover{border-color:var(--brand-light);color:var(--brand-deep)}
+.tag-btn.is-active{background:var(--brand);border-color:var(--brand);color:#fff}
+.result-hint{font-size:.88rem;color:var(--ink-soft);margin:0 0 1.1rem}
+
+.card-grid{
+  display:grid;grid-template-columns:repeat(auto-fit,minmax(255px,1fr));gap:1.2rem;
+}
+.trick-card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;
+  transition:transform .22s,box-shadow .22s,border-color .22s;
+}
+.trick-card:hover{transform:translateY(-5px);box-shadow:var(--shadow);border-color:#c7dcec}
+.trick-card img{aspect-ratio:16/10;object-fit:cover;width:100%}
+.trick-body{padding:1rem 1.05rem 1.1rem;display:flex;flex-direction:column;gap:.55rem;flex:1}
+.trick-body h3{margin:0;font-size:1.06rem;color:var(--brand-deep);line-height:1.4}
+.trick-body p{margin:0;font-size:.92rem;color:var(--ink-soft)}
+.trick-meta{display:flex;justify-content:space-between;align-items:center;gap:.6rem;margin-top:auto;padding-top:.5rem}
+.badge{font-size:.76rem;font-weight:700;color:var(--brand);background:#e7f1f9;border-radius:99px;padding:.16rem .6rem}
+.like-btn{
+  border:1px solid var(--line);background:#fff;border-radius:99px;
+  padding:.3rem .8rem;font-size:.84rem;color:var(--ink-soft);font-weight:600;
+  display:inline-flex;align-items:center;gap:.3rem;transition:all .18s;
+}
+.like-btn:hover{border-color:var(--accent);color:#8a5a06}
+.like-btn.is-liked{background:var(--accent-soft);border-color:var(--accent);color:#8a5a06}
+.empty-tip{
+  grid-column:1/-1;text-align:center;padding:2rem 1rem;color:var(--ink-soft);
+  background:var(--card);border:1px dashed var(--line);border-radius:var(--radius);
+}
+
+/* ===== 时间线 ===== */
+.timeline{position:relative;margin:0;padding:0 0 0 1.5rem;list-style:none;border-left:2px solid var(--line)}
+.timeline li{position:relative;padding:0 0 1.6rem 1rem}
+.timeline li::before{
+  content:"";position:absolute;left:-1.99rem;top:.42rem;
+  width:12px;height:12px;border-radius:50%;background:var(--brand);
+  border:3px solid #fff;box-shadow:0 0 0 1px var(--line);
+}
+.timeline time{font-size:.84rem;font-weight:700;color:var(--brand);letter-spacing:.4px}
+.timeline h3{margin:.15rem 0 .3rem;font-size:1.02rem;color:var(--brand-deep)}
+.timeline p{margin:0;font-size:.93rem;color:var(--ink-soft)}
+
+/* ===== 数据条 ===== */
+.metrics{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:1rem}
+.metric{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.2rem 1.1rem;text-align:center;
+}
+.metric b{display:block;font-size:clamp(1.5rem,1rem + 1.6vw,2.1rem);color:var(--brand);font-weight:800}
+.metric span{font-size:.88rem;color:var(--ink-soft)}
+
+/* ===== 问答 ===== */
+.faq{border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;background:var(--card)}
+.faq details{border-bottom:1px solid var(--line)}
+.faq details:last-child{border-bottom:0}
+.faq summary{
+  cursor:pointer;list-style:none;padding:1rem 1.1rem;font-weight:700;color:var(--brand-deep);
+  display:flex;justify-content:space-between;gap:1rem;align-items:center;font-size:.98rem;
+}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{
+  content:"＋";color:var(--brand);font-weight:700;font-size:1.05rem;flex:0 0 auto;transition:transform .2s;
+}
+.faq details[open] summary::after{content:"－"}
+.faq summary:hover{background:#f2f8fd}
+.faq .faq-body{padding:0 1.1rem 1.05rem;color:var(--ink-soft);font-size:.94rem}
+
+/* ===== 订阅 ===== */
+.cta{
+  background:linear-gradient(120deg,var(--brand-deep),var(--brand) 70%,var(--brand-light));
+  color:#eaf4fc;border-radius:var(--radius);padding:clamp(1.6rem,4vw,2.6rem);
+  display:grid;grid-template-columns:1.1fr .9fr;gap:1.6rem;align-items:center;
+}
+.cta h2{margin:0 0 .6rem;font-size:clamp(1.3rem,.9rem + 1.3vw,1.85rem);color:#fff}
+.cta p{margin:0;color:#c8e0f0}
+.cta form{display:flex;flex-wrap:wrap;gap:.6rem}
+.cta input[type="email"]{
+  flex:1 1 190px;min-width:0;padding:.72rem .95rem;border-radius:11px;
+  border:1px solid rgba(255,255,255,.35);background:rgba(255,255,255,.12);color:#fff;font-size:.95rem;
+}
+.cta input[type="email"]::placeholder{color:#b9d5e9}
+.form-msg{font-size:.88rem;margin-top:.6rem;color:#ffe1ad;min-height:1.2em}
+
+/* ===== 页脚 ===== */
+.site-footer{background:#0f2a41;color:#b9d0e2;margin-top:1rem}
+.footer-inner{
+  max-width:var(--maxw);margin:0 auto;padding:2.4rem 1.1rem 1.4rem;
+  display:grid;grid-template-columns:1.3fr .9fr .9fr;gap:1.8rem;
+}
+.footer-inner h3{color:#fff;font-size:1rem;margin:0 0 .7rem}
+.footer-inner p{font-size:.9rem;margin:0 0 .6rem}
+.footer-inner ul{list-style:none;margin:0;padding:0;font-size:.9rem;display:grid;gap:.42rem}
+.footer-inner a{color:#b9d0e2}
+.footer-inner a:hover{color:#fff}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.12);
+  max-width:var(--maxw);margin:0 auto;padding:1rem 1.1rem 2rem;
+  font-size:.84rem;color:#8fb0c8;display:flex;flex-wrap:wrap;gap:.6rem 1.4rem;justify-content:space-between;
+}
+
+/* ===== 浮动按钮 ===== */
+.to-top{
+  position:fixed;right:1rem;bottom:1.1rem;z-index:70;
+  width:46px;height:46px;border-radius:50%;border:1px solid var(--line);
+  background:#fff;color:var(--brand-deep);font-size:1.1rem;font-weight:700;
+  box-shadow:var(--shadow);opacity:0;visibility:hidden;transition:opacity .25s,transform .25s;
+}
+.to-top.is-show{opacity:1;visibility:visible}
+.to-top:hover{transform:translateY(-3px)}
+
+.toast{
+  position:fixed;left:50%;bottom:1.6rem;transform:translate(-50%,20px);
+  background:#12324f;color:#eaf4fc;padding:.66rem 1.1rem;border-radius:99px;
+  font-size:.9rem;opacity:0;visibility:hidden;transition:all .28s;z-index:90;
+  box-shadow:0 10px 26px rgba(18,50,79,.35);max-width:88vw;
+}
+.toast.is-show{opacity:1;visibility:visible;transform:translate(-50%,0)}
+
+/* ===== 响应式 ===== */
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;gap:1.8rem}
+  .hero-cards{grid-template-columns:repeat(auto-fit,minmax(180px,1fr))}
+  .about-grid{grid-template-columns:1fr}
+  .cta{grid-template-columns:1fr}
+  .footer-inner{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-flex}
+  .site-nav{
+    position:absolute;left:0;right:0;top:100%;
+    background:#fff;border-bottom:1px solid var(--line);
+    box-shadow:var(--shadow);
+    display:none;
+  }
+  .site-nav.is-open{display:block}
+  .site-nav ul{flex-direction:column;padding:.5rem .7rem .8rem;gap:.15rem}
+  .site-nav a{padding:.6rem .8rem}
+  .hero-stats{gap:1.3rem}
+  .footer-inner{grid-template-columns:1fr}
+  .section{padding:2.2rem 1.1rem}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="nav-wrap">
+    <a class="logo" href="#top">
+      <span class="logo-mark" aria-hidden="true">78</span>
+      78m打扑克
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="siteNav">☰ 菜单</button>
+    <nav class="site-nav" id="siteNav" aria-label="主导航">
+      <ul>
+        <li><a href="#about" class="is-active">品牌介绍</a></li>
+        <li><a href="#tricks">牌技精选</a></li>
+        <li><a href="#timeline">赛事资讯</a></li>
+        <li><a href="#metrics">数据观察</a></li>
+        <li><a href="#faq">常见问答</a></li>
+        <li><a href="#subscribe">订阅提醒</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="hero-inner">
+      <div>
+        <h1 id="hero-title">78m打扑克，让每一手<em>牌</em>都有章法</h1>
+        <p class="lead">
+          78m打扑克是一个面向棋牌爱好者的线上娱乐与技艺交流品牌。我们把打扑克的决策逻辑拆成可复盘的步骤，
+          用牌局解析、位置观念、下注尺度与心态管理，帮助玩家在轻松愉快的氛围里提升判断力，
+          体验纯粹的扑克乐趣。
+        </p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#tricks">查看牌技精选</a>
+          <a class="btn btn-ghost" href="#about">了解品牌理念</a>
+        </div>
+      </div>
+      <div class="hero-cards">
+        <div class="hero-card">
+          <b>每日牌局复盘</b>
+          <span>从起手牌范围到河牌决策，逐街拆解，把经验变成方法。</span>
+        </div>
+        <div class="hero-card">
+          <b>新手友好引导</b>
+          <span>术语表、位置概念、赔率速查，打扑克入门不再靠猜。</span>
+        </div>
+        <div class="hero-card">
+          <b>健康娱乐倡导</b>
+          <span>理性参与、量力而行，78m打扑克倡导可持续的棋牌乐趣。</span>
+        </div>
+      </div>
+    </div>
+    <div class="hero-stats" aria-label="平台概况">
+      <div><b>36</b><span>牌技专题持续更新</span></div>
+      <div><b>常驻</b><span>每日复盘与新手指引</span></div>
+      <div><b>0</b><span>套路化"必胜"宣传</span></div>
+    </div>
+  </section>
+
+  <section class="section" id="about" aria-labelledby="about-title">
+    <div class="section-head">
+      <span class="eyebrow">品牌理念</span>
+      <h2 id="about-title">78m打扑克：把扑克当作一门可学习的技艺</h2>
+      <p>
+        我们相信，打扑克的乐趣并不在于偶然的运气，而在于对局面的耐心阅读与对自身节奏的掌控。
+        78m打扑克围绕"看牌、算牌、控牌"三条主线组织内容，让玩家在真实的牌桌情境中理解每一个选择的代价与收益。
+      </p>
+    </div>
+    <div class="about-grid">
+      <div class="about-media">
+        <img src="https://images.unsplash.com/photo-1511193311914-0346f16efe90?auto=format&fit=crop&w=900&q=70"
+             alt="78m打扑克牌桌上摆放的扑克牌与筹码，用于牌技讲解配图"
+             width="900" height="600" loading="lazy" decoding="async">
+      </div>
+      <div>
+        <p>
+          在 78m打扑克的内容体系中，位置观念始终排在第一位。同一个起手牌在不同座位上价值差距明显，
+          后位的信息优势让玩家更容易判断对手的意图，而前位则需要更谨慎地管理范围。
+          我们把这一原则写成可对照的表格，方便初学者在实战前后快速回顾。
+        </p>
+        <ul class="about-list">
+          <li><strong>起手牌范围：</strong>按位置、筹码深度与对手风格三档划分，避免"什么都想打"。</li>
+          <li><strong>下注尺度：</strong>小注探路与大注施压各有适用场景，尺度是信息的载体。</li>
+          <li><strong>情绪管理：</strong>连败之后的第一手牌往往最容易出错，78m打扑克建议先离开牌桌三分钟。</li>
+          <li><strong>复盘习惯：</strong>把值得商榷的牌局记录下来，比记住十个术语更有价值。</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="tricks" aria-labelledby="tricks-title">
+    <div class="section-head">
+      <span class="eyebrow">牌技精选</span>
+      <h2 id="tricks-title">78m打扑克牌技专题：按主题筛选你所关心的内容</h2>
+      <p>
+        输入关键词或点击标签，快速定位与你当前阶段匹配的打扑克专题。
+        所有内容均围绕决策逻辑展开，不承诺任何"稳赢"结果。
+      </p>
+    </div>
+
+    <div class="filter-bar">
+      <label for="searchInput" class="visually-hidden" style="position:absolute!important;clip:rect(0 0 0 0);width:1px;height:1px;overflow:hidden">搜索牌技专题</label>
+      <input id="searchInput" type="search" placeholder="搜索：起手牌 / 位置 / 赔率 / 筹码深度" autocomplete="off">
+      <div class="tag-group" role="group" aria-label="按标签筛选">
+        <button class="tag-btn is-active" data-tag="全部">全部</button>
+        <button class="tag-btn" data-tag="起手牌">起手牌</button>
+        <button class="tag-btn" data-tag="位置">位置</button>
+        <button class="tag-btn" data-tag="赔率">赔率</button>
+        <button class="tag-btn" data-tag="心态">心态</button>
+      </div>
+    </div>
+    <p class="result-hint" id="resultHint">当前共显示 <span id="countNum">6</span> 个专题。</p>
+
+    <div class="card-grid" id="cardGrid">
+
+      <article class="trick-card" data-tag="起手牌" data-key="起手牌 范围 前位 后位 紧凶">
+        <img src="https://images.unsplash.com/photo-1518895949257-7621c3c786d7?auto=format&fit=crop&w=600&q=70"
+             alt="78m打扑克起手牌范围示意，桌面摊开的扑克牌" width="600" height="375" loading="lazy">
+        <div class="trick-body">
+          <span class="badge">起手牌</span>
+          <h3>起手牌范围：从"想玩"到"值得玩"</h3>
+          <p>前位收紧、后位放宽，是打扑克最基础也最有效的一条纪律。本篇给出九人桌的对照思路。</p>
+          <div class="trick-meta">
+            <button class="like-btn" data-likes="128"><span class="like-icon" aria-hidden="true">♡</span><span class="like-num">128</span> 赞</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="trick-card" data-tag="位置" data-key="位置 按钮位 盲注 信息优势">
+        <img src="https://images.unsplash.com/photo-1511882150382-421056c89033?auto=format&fit=crop&w=600&q=70"
+             alt="78m打扑克位置观念讲解配图，牌桌上不同座位与筹码" width="600" height="375" loading="lazy">
+        <div class="trick-body">
+          <span class="badge">位置</span>
+          <h3>位置就是信息：按钮位为何如此重要</h3>
+          <p>在 78m打扑克，按钮位的价值来自最后行动的权利。掌握位置节奏，等于多看一张"心理牌"。</p>
+          <div class="trick-meta">
+            <button class="like-btn" data-likes="96"><span class="like-icon" aria-hidden="true">♡</span><span class="like-num">96</span> 赞</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="trick-card" data-tag="赔率" data-key="赔率 底池 计算 跟注 数学">
+        <img src="https://images.unsplash.com/photo-1521990233765-8029c5b0f4b3?auto=format&fit=crop&w=600&q=70"
+             alt="78m打扑克底池赔率计算说明配图，筹码堆叠与纸牌" width="600" height="375" loading="lazy">
+        <div class="trick-body">
+          <span class="badge">赔率</span>
+          <h3>底池赔率速算：跟得起，还是该放</h3>
+          <p>把底池赔率换算成所需胜率，是打扑克避免"感觉型跟注"的关键一步，本篇附三组实算。</p>
+          <div class="trick-meta">
+            <button class="like-btn" data-likes="141"><span class="like-icon" aria-hidden="true">♡</span><span class="like-num">141</span> 赞</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="trick-card" data-tag="心态" data-key="心态 情绪 连败 冷静 复盘">
+        <img src="https://images.unsplash.com/photo-1541278107931-e006523892df?auto=format&fit=crop&w=600&q=70"
+             alt="78m打扑克心态管理配图，玩家在牌桌边思考自己的决策" width="600" height="375" loading="lazy">
+        <div class="trick-body">
+          <span class="badge">心态</span>
+          <h3>连败期自救：先管情绪，再管牌</h3>
+          <p>78m打扑克始终强调，情绪上头时的每一次加注都在透支判断力。这里有三条可执行的止损习惯。</p>
+          <div class="trick-meta">
+            <button class="like-btn" data-likes="87"><span class="like-icon" aria-hidden="true">♡</span><span class="like-num">87</span> 赞</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="trick-card" data-tag="位置" data-key="反加注 3bet 再加注 策略 对局">
+        <img src="https://images.unsplash.com/photo-1518199266791-5375a83190b7?auto=format&fit=crop&w=600&q=70"
+             alt="78m打扑克反加注时机分析配图，牌桌上翻开的纸牌" width="600" height="375" loading="lazy">
+        <div class="trick-body">
+          <span class="badge">位置</span>
+          <h3>反加注的时机：不是牌大就能反加</h3>
+          <p>面对后位松开者，适度的反加注能夺回主动权；面对紧手，盲目的反加只是送筹码。</p>
+          <div class="trick-meta">
+            <button class="like-btn" data-likes="73"><span class="like-icon" aria-hidden="true">♡</span><span class="like-num">73</span> 赞</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="trick-card" data-tag="赔率" data-key="听牌 赔率 隐含赔率 河牌">
+        <img src="https://images.unsplash.com/photo-1502518818520-6fbf1e3d7d8c?auto=format&fit=crop&w=600&q=70"
+             alt="78m打扑克听牌与隐含赔率讲解配图，成排扑克牌与筹码" width="600" height="375" loading="lazy">
+        <div class="trick-body">
+          <span class="badge">赔率</span>
+          <h3>听牌与隐含赔率：别只看眼前底池</h3>
+          <p>成牌之后还能拿到多少价值，决定了听牌是否值得追。78m打扑克用三段式思路帮你看清账。</p>
+          <div class="trick-meta">
+            <button class="like-btn" data-likes="112"><span class="like-icon" aria-hidden="true">♡</span><span class="like-num">112</span> 赞</button>
+          </div>
+        </div>
+      </article>
+
+    </div>
+  </section>
+
+  <section class="section" id="timeline" aria-labelledby="timeline-title">
+    <div class="section-head">
+      <span class="eyebrow">赛事资讯</span>
+      <h2 id="timeline-title">78m打扑克与牌局圈子的新鲜事</h2>
+      <p>从线上牌局到线下交流，我们记录与打扑克相关的动态与观察，帮助你了解圈内正在发生什么。</p>
+    </div>
+    <ol class="timeline">
+      <li>
+        <time datetime="2026-12-18">2026年12月18日</time>
+        <h3>78m打扑克冬季牌技交流周收官</h3>
+        <p>为期七天的线上交流活动聚焦"后位决策"与"筹码深度管理"，参与者在每日复盘中提交自己的关键手牌，由主讲人逐层拆解思路差异。</p>
+      </li>
+      <li>
+        <time datetime="2026-11-26">2026年11月26日</time>
+        <h3>新手上路指南第 3 版更新上线</h3>
+        <p>新版指南调整了术语表的顺序，将位置概念提前到第一章，并补充了底池赔率的速记口诀，便于打扑克初学者边玩边查。</p>
+      </li>
+      <li>
+        <time datetime="2026-10-30">2026年10月30日</time>
+        <h3>牌局复盘栏目增设"争议手牌"特辑</h3>
+        <p>每期挑选两手存在明显分歧的牌局，把支持跟注与支持弃牌的两套理由并列呈现，鼓励读者自行判断，而不是接受唯一答案。</p>
+      </li>
+      <li>
+        <time datetime="2026-09-14">2026年9月14日</time>
+        <h3>健康娱乐提示：理性参与是前提</h3>
+        <p>78m打扑克重申品牌立场——所有内容仅供技艺交流与娱乐参考，请合理安排时间与预算，享受扑克本身的思考乐趣。</p>
+      </li>
+    </ol>
+  </section>
+
+  <section class="section" id="metrics" aria-labelledby="metrics-title">
+    <div class="section-head">
+      <span class="eyebrow">数据观察</span>
+      <h2 id="metrics-title">看得见的细节，才是打扑克的真正门槛</h2>
+      <p>我们整理了一些与打扑克决策相关的观察数据，用来提醒玩家：多数失误并非"运气差"，而是忽略了这几个环节。</p>
+    </div>
+    <div class="metrics">
+      <div class="metric"><b>62%</b><span>新手失误集中在翻牌前的跟注范围</span></div>
+      <div class="metric"><b>4 倍</b><span>后位玩家的信息优势带来的决策改善</span></div>
+      <div class="metric"><b>3 分钟</b><span>情绪上头后的建议冷静时长</span></div>
+      <div class="metric"><b>1 张</b><span>多做一次复盘的记录，胜过十次凭感觉</span></div>
+    </div>
+  </section>
+
+  <section class="section" id="faq" aria-labelledby="faq-title">
+    <div class="section-head">
+      <span class="eyebrow">常见问答</span>
+      <h2 id="faq-title">关于 78m打扑克，玩家常问的几个问题</h2>
+      <p>点击问题标题即可展开答案，帮助你更快了解我们的内容定位与使用方式。</p>
+    </div>
+    <div class="faq">
+      <details open>
+        <summary>78m打扑克主要提供哪些内容？</summary>
+        <div class="faq-body">
+          我们以打扑克的技艺交流为核心，提供起手牌范围、位置观念、下注尺度、底池赔率、心态管理与牌局复盘等专题内容，
+          同时记录牌局圈子的动态资讯，帮助不同阶段的玩家找到适合自己的学习路径。
+        </div>
+      </details>
+      <details>
+        <summary>零基础能看懂这里的牌技内容吗？</summary>
+        <div class="faq-body">
+          可以。78m打扑克在每篇专题中都附带术语解释与情境示例，建议按"起手牌 → 位置 → 赔率 → 心态"的顺序阅读，
+          配合自己的牌局记录对照理解，通常两三周就能建立起基本的打扑克思维框架。
+        </div>
+      </details>
+      <details>
+        <summary>为什么页面反复强调理性与健康娱乐？</summary>
+        <div class="faq-body">
+          扑克本质上是概率与心理的博弈，容易被情绪放大。我们坚持不宣传任何"稳赢"承诺，也不鼓励超出自身承受范围的参与，
+          希望玩家把注意力放在决策逻辑本身带来的思考乐趣上。
+        </div>
+      </details>
+      <details>
+        <summary>牌局复盘内容可以照着做吗？</summary>
+        <div class="faq-body">
+          复盘内容提供的是思路参考，而不是固定公式。同一手牌在不同对手、不同筹码深度下的最优处理可能完全不同，
+          78m打扑克鼓励读者结合自身对局的实际情况灵活判断，并在实践中不断修正自己的范围理解。
+        </div>
+      </details>
+    </div>
+  </section>
+
+  <section class="section" id="subscribe" aria-labelledby="subscribe-title">
+    <div class="cta">
+      <div>
+        <h2 id="subscribe-title">订阅 78m打扑克周报</h2>
+        <p>每周一封邮件，汇总最新牌技专题、争议手牌解析与圈子动态，让你不错过任何一次值得复盘的思考。</p>
+      </div>
+      <div>
+        <form id="subForm" novalidate>
+          <label for="subEmail" style="position:absolute!important;clip:rect(0 0 0 0);width:1px;height:1px;overflow:hidden">邮箱地址</label>
+          <input id="subEmail" type="email" placeholder="请输入你的邮箱地址" required>
+          <button class="btn btn-primary" type="submit">立即订阅</button>
+        </form>
+        <p class="form-msg" id="formMsg" role="status" aria-live="polite"></p>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="footer-inner">
+    <div>
+      <h3>78m打扑克</h3>
+      <p>专注扑克技艺交流与健康娱乐倡导的品牌站点。我们相信，打扑克的魅力在于思考，而非侥幸。</p>
+      <p>所有牌技内容仅供学习参考，请理性参与、量力而行。</p>
+    </div>
+    <div>
+      <h3>快速导航</h3>
+      <ul>
+        <li><a href="#about">品牌介绍</a></li>
+        <li><a href="#tricks">牌技精选</a></li>
+        <li><a href="#timeline">赛事资讯</a></li>
+        <li><a href="#faq">常见问答</a></li>
+      </ul>
+    </div>
+    <div>
+      <h3>关注方式</h3>
+      <ul>
+        <li><a href="#subscribe">订阅周报邮件</a></li>
+        <li><a href="#tricks">查看最新专题</a></li>
+        <li><a href="#metrics">了解数据观察</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <span>© 2026 78m打扑克 保留所有权利</span>
+    <button class="like-btn" id="copyLink" type="button">复制本页链接</button>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" type="button" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function () {
+  "use strict";
+
+  /* ---------- 移动端导航折叠 ---------- */
+  var navToggle = document.getElementById('navToggle');
+  var siteNav = document.getElementById('siteNav');
+  navToggle.addEventListener('click', function () {
+    var open = siteNav.classList.toggle('is-open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '✕ 关闭' : '☰ 菜单';
+  });
+  siteNav.addEventListener('click', function (e) {
+    if (e.target.tagName === 'A' && window.innerWidth <= 768) {
+      siteNav.classList.remove('is-open');
+      navToggle.setAttribute('aria-expanded', 'false');
+      navToggle.textContent = '☰ 菜单';
+    }
+  });
+
+  /* ---------- 导航高亮（滚动） ---------- */
+  var navLinks = Array.prototype.slice.call(document.querySelectorAll('.site-nav a[href^="#"]'));
+  var sections = navLinks.map(function (a) { return document.querySelector(a.getAttribute('href')); });
+  function syncNav() {
+    var pos = window.scrollY + 130;
+    var idx = 0;
+    sections.forEach(function (sec, i) {
+      if (sec && sec.offsetTop <= pos) idx = i;
+    });
+    navLinks.forEach(function (a, i) {
+      a.classList.toggle('is-active', i === idx);
+    });
+  }
+  window.addEventListener('scroll', syncNav, { passive: true });
+  syncNav();
+
+  /* ---------- Toast ---------- */
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg) {
+    toast.textContent = msg;
+    toast.classList.add('is-show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function () { toast.classList.remove('is-show'); }, 2400);
+  }
+
+  /* ---------- 搜索 + 标签筛选 ---------- */
+  var cards = Array.prototype.slice.call(document.querySelectorAll('.trick-card'));
+  var searchInput = document.getElementById('searchInput');
+  var tagBtns = Array.prototype.slice.call(document.querySelectorAll('.tag-btn'));
+  var countNum = document.getElementById('countNum');
+  var resultHint = document.getElementById('resultHint');
+  var grid = document.getElementById('cardGrid');
+  var activeTag = '全部';
+
+  function applyFilter() {
+    var kw = searchInput.value.trim().toLowerCase();
+    var shown = 0;
+    cards.forEach(function (card) {
+      var tag = card.getAttribute('data-tag');
+      var key = (card.getAttribute('data-key') + ' ' + card.textContent).toLowerCase();
+      var okTag = activeTag === '全部' || tag === activeTag;
+      var okKw = kw === '' || key.indexOf(kw) !== -1;
+      var show = okTag && okKw;
+      card.style.display = show ? '' : 'none';
+      if (show) shown++;
+    });
+    countNum.textContent = shown;
+
+    var empty = grid.querySelector('.empty-tip');
+    if (shown === 0) {
+      if (!empty) {
+        empty = document.createElement('div');
+        empty.className = 'empty-tip';
+        empty.textContent = '没有找到匹配的牌技专题，试试更换关键词或清除筛选条件。';
+        grid.appendChild(empty);
+      }
+      resultHint.textContent = '当前筛选没有匹配结果。';
+    } else if (empty) {
+      empty.remove();
+      resultHint.innerHTML = '当前共显示 <span id="countNum">' + shown + '</span> 个专题。';
+      countNum = document.getElementById('countNum');
+    }
+  }
+
+  tagBtns.forEach(function (btn) {
+    btn.addEventListener('click', function () {
+      tagBtns.forEach(function (b) { b.classList.remove('is-active'); });
+      btn.classList.add('is-active');
+      activeTag = btn.getAttribute('data-tag');
+      applyFilter();
+    });
+  });
+
+  var debounce;
+  searchInput.addEventListener('input', function () {
+    clearTimeout(debounce);
+    debounce = setTimeout(applyFilter, 180);
+  });
+
+  /* ---------- 点赞 ---------- */
+  var likeBtns = Array.prototype.slice.call(document.querySelectorAll('.like-btn[data-likes]'));
+  likeBtns.forEach(function (btn) {
+    btn.addEventListener('click', function () {
+      var base = parseInt(btn.getAttribute('data-likes'), 10);
+      var liked = btn.classList.toggle('is-liked');
+      var numEl = btn.querySelector('.like-num');
+      var iconEl = btn.querySelector('.like-icon');
+      numEl.textContent = liked ? base + 1 : base;
+      if (iconEl) iconEl.textContent = liked ? '♥' : '♡';
+      showToast(liked ? '感谢你的认可，已点赞这篇打扑克专题' : '已取消点赞');
+    });
+  });
+
+  /* ---------- 复制链接 ---------- */
+  var copyLink = document.getElementById('copyLink');
+  copyLink.addEventListener('click', function () {
+    var url = window.location.href;
+    var done = function () { showToast('页面链接已复制到剪贴板'); };
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(url).then(done, function () { showToast('复制失败，请手动复制地址栏链接'); });
+    } else {
+      var ta = document.createElement('textarea');
+      ta.value = url;
+      ta.style.position = 'fixed';
+      ta.style.opacity = '0';
+      document.body.appendChild(ta);
+      ta.select();
+      try { document.execCommand('copy'); done(); } catch (err) { showToast('复制失败，请手动复制地址栏链接'); }
+      document.body.removeChild(ta);
+    }
+  });
+
+  /* ---------- 订阅表单 ---------- */
+  var subForm = document.getElementById('subForm');
+  var subEmail = document.getElementById('subEmail');
+  var formMsg = document.getElementById('formMsg');
+  subForm.addEventListener('submit', function (e) {
+    e.preventDefault();
+    var v = subEmail.value.trim();
+    if (!v) {
+      formMsg.textContent = '请先填写邮箱地址。';
+      subEmail.focus();
+      return;
+    }
+    if (!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(v)) {
+      formMsg.textContent = '邮箱格式看起来不太对，请检查后再试一次。';
+      subEmail.focus();
+      return;
+    }
+    formMsg.textContent = '订阅成功！78m打扑克周报将发送至 ' + v + '。';
+    subEmail.value = '';
+    showToast('订阅成功，期待与你一起复盘牌局');
+  });
+
+  /* ---------- 回到顶部 ---------- */
+  var toTop = document.getElementById('toTop');
+  function toggleTop() {
+    toTop.classList.toggle('is-show', window.scrollY > 420);
+  }
+  window.addEventListener('scroll', toggleTop, { passive: true });
+  toggleTop();
+  toTop.addEventListener('click', function () {
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://www.78m-puke.example/#website",
+      "url": "https://www.78m-puke.example/",
+      "name": "78m打扑克",
+      "description": "78m打扑克是专注线上棋牌娱乐与扑克技艺交流的品牌站点，提供打扑克技巧解析、牌局复盘与娱乐资讯。",
+      "inLanguage": "zh-CN",
+      "publisher": { "@id": "https://www.78m-puke.example/#organization" }
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://www.78m-puke.example/#organization",
+      "name": "78m打扑克",
+      "url": "https://www.78m-puke.example/",
+      "slogan": "让每一手牌都有章法",
+      "description": "78m打扑克围绕看牌、算牌、控牌组织内容，倡导理性参与与健康娱乐。"
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://www.78m-puke.example/#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "78m打扑克主要提供哪些内容？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "我们以打扑克的技艺交流为核心，提供起手牌范围、位置观念、下注尺度、底池赔率、心态管理与牌局复盘等专题内容，同时记录牌局圈子的动态资讯。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "零基础能看懂这里的牌技内容吗？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "可以。每篇专题附带术语解释与情境示例，按起手牌、位置、赔率、心态的顺序阅读，通常两三周即可建立基本的打扑克思维框架。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "为什么页面反复强调理性与健康娱乐？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "扑克是概率与心理的博弈，容易被情绪放大。我们坚持不宣传任何稳赢承诺，鼓励玩家关注决策逻辑本身带来的思考乐趣。"
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+
+</body>
+</html>
